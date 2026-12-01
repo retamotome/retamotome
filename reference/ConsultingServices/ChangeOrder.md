@@ -378,7 +378,7 @@ This Change Order constitutes the entire agreement between the Parties with resp
 
 ## 十三、雙方簽署 | SIGNATURES
 
-雙方確認已充分閱讀、理解並同意本變更單之全部內容。
+雙方確認已充分閱讀、瞭解並同意本變更單之全部內容。
 
 IN WITNESS WHEREOF, the Parties acknowledge that they have read, understood, and agreed to all terms and conditions of this Change Order and have executed it through their duly authorized representatives.
 

@@ -89,7 +89,7 @@ The rating is slightly lower than Athena because the candidate's strongest motiv
 
 赫菲斯托斯代表受評者將抽象領會轉化為具體、可運作結構的能力。星盤中的摩羯座第10宮與處女座第6宮，對雙魚座與水瓶座所帶來的高度抽象性形成重要的實務平衡，使受評者不只是停留在概念與洞察層次，而會同時關注品質、專業標準、結構、可重複性，以及架構決策真正落地之後可能產生的結果。因此，受評者具備將洞察進一步整理為框架、方法論、架構原則或分析模型的能力。
 
-然而，赫菲斯托斯的適配度略低於雅典娜，主要原因並不是缺乏工程化能力，而是受評者的核心驅動力似乎更偏向於理解、設計與改善，而不是長期維持已經穩定的重複性流程。因此，當需要建立一套新的方法、架構或分析框架時，受評者可能具有相當高的投入度；但當系統已經成熟，工作主要轉變成例行性的維護、行政追蹤與持續管理時，其內在動機可能相對下降。
+然而，赫菲斯托斯的適配度略低於雅典娜，主要原因並不是缺乏工程化能力，而是受評者的核心驅動力似乎更偏向於瞭解、設計與改善，而不是長期維持已經穩定的重複性流程。因此，當需要建立一套新的方法、架構或分析框架時，受評者可能具有相當高的投入度；但當系統已經成熟，工作主要轉變成例行性的維護、行政追蹤與持續管理時，其內在動機可能相對下降。
 
 ---
 
@@ -219,7 +219,7 @@ The candidate appears capable of coordinating people around ideas, objectives, a
 
 The candidate may possess considerably more political awareness than political motivation. The deeper-house and relationship-oriented components of the chart can support sensitivity to power dynamics, hidden incentives, information asymmetry, and interpersonal positioning. However, awareness does not necessarily translate into a desire to participate in political maneuvering. The candidate is therefore likely to recognize organizational politics when it affects the work, while simultaneously preferring environments in which professional reasoning and evidence carry greater weight than political positioning. This distinction is important because a low preference for political activity should not be interpreted as an inability to understand organizational dynamics.
 
-受評者可能具備高於一般程度的組織政治敏感度，但「看得懂政治」與「願意投入政治運作」是兩種不同的能力。星盤中的深層宮位與關係軸線，使其可能注意到權力關係、資訊不對稱、隱性利益與角色定位等因素；然而，這並不表示其會自然地希望參與政治操作。比較合理的判斷是，受評者能夠領會組織政治對工作的影響，但更偏好專業判斷、證據與實際成果能夠產生決定性作用的環境。因此，較低的政治適配度不應被理解為缺乏組織敏感度，而比較接近「具備觀察能力，但未必願意把主要精力投入政治遊戲」。
+受評者可能具備高於一般程度的組織政治敏感度，但「看得懂政治」與「願意投入政治運作」是兩種不同的能力。星盤中的深層宮位與關係軸線，使其可能注意到權力關係、資訊不對稱、隱性利益與角色定位等因素；然而，這並不表示其會自然地希望參與政治操作。比較合理的判斷是，受評者能夠領會組織政治對工作的影響，但更偏好專業判斷、證據與實際成果能夠產生決定性作用的環境。因此，較低的政治適配度不應被瞭解為缺乏組織敏感度，而比較接近「具備觀察能力，但未必願意把主要精力投入政治遊戲」。
 
 ---
 

@@ -130,7 +130,7 @@ Workflow Runtime 負責定義整個機器人作業的業務規則。
 
 也就是當 PM1 忙碌時，將工作派送至 PM2。
 
-適合具有明確規則、可預測條件及需要可追溯決策的業務場景。
+適合具有明確規則、可預測條件及需要可追溯決策的業務情境。
 
 ### **4.2 RL / AI Agent**
 
@@ -247,7 +247,7 @@ GPU 不只是用於畫面渲染，也可能參與物理模擬及其他運算工�
 - Unreal Engine
 - Unity
 
-負責 3D 場景、視覺化及渲染。
+負責 3D 情境、視覺化及渲染。
 
 此處的設計理念是將 3D Rendering 與 Physics Engine 分離。
 
@@ -302,7 +302,7 @@ GPU 不只是用於畫面渲染，也可能參與物理模擬及其他運算工�
 
 - PhysX：物理模擬。
 - RTX Renderer：視覺渲染。
-- OpenUSD：3D 場景資料交換。
+- OpenUSD：3D 情境資料交換。
 - Sensor Simulation：感測器模擬。
 - Distributed Collaboration：分散式協作。
 
@@ -353,7 +353,7 @@ GPU 不只是用於畫面渲染，也可能參與物理模擬及其他運算工�
 | 技術自主性          | 可自行選擇及替換技術        | 必須自行維護整合架構          |
 | 平台依賴           | 降低單一廠商鎖定          | 多個元件可能形成新的整合依賴      |
 | 開發成本           | 可依需求採用開源技術        | 需要投入較多系統整合與維護人力     |
-| Simulation     | 可依場景選擇不同引擎        | 物理精度與模擬一致性需要驗證      |
+| Simulation     | 可依情境選擇不同引擎        | 物理精度與模擬一致性需要驗證      |
 | AI Integration | 可自由選擇 AI Provider | 模型管理、部署及推論效能需要自行處理  |
 | 擴充能力           | 模組化架構有利於長期演進      | Adapter 與介面標準需要自行建立 |
 
@@ -385,7 +385,7 @@ GPU 不只是用於畫面渲染，也可能參與物理模擬及其他運算工�
 
 然而，自主開發的核心價值應放在企業差異化能力，例如 Workflow Engine、Simulation Adapter、Domain-specific Simulation Model 及設備整合，而不是為了取代 NVIDIA 而重新開發所有底層技術。
 
-建議採取 Hybrid Architecture，依據實際應用場景決定哪些技術採用 NVIDIA，哪些技術由企業自主掌握。
+建議採取 Hybrid Architecture，依據實際應用情境決定哪些技術採用 NVIDIA，哪些技術由企業自主掌握。
 
 更進一步的策略：
 

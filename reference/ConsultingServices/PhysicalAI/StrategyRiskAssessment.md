@@ -22,11 +22,11 @@
 
 ![Technology Strategy & Risk Assessment](./img/NVIDIA-Study_copyright-RiskAnalysis.jpg)  
 
-NVIDIA Physical AI 的核心方向，是透過 AI、物理模擬、數位分身及強化學習，讓 AI 不只理解數位世界中的資訊，也能理解真實物理世界中的物體、環境、動態與因果關係。
+NVIDIA Physical AI 的核心方向，是透過 AI、物理模擬、數位分身及強化學習，讓 AI 不只瞭解數位世界中的資訊，也能瞭解真實物理世界中的物體、環境、動態與因果關係。
 
 其技術架構可以分成五個主要層次：
 
-1. **World Foundation Model：** 透過 Cosmos 建立對物理世界的理解。
+1. **World Foundation Model：** 透過 Cosmos 建立對物理世界的瞭解。
 2. **Robot Simulation：** 透過 Isaac Sim 建立機器人與設備的虛擬模擬環境。
 3. **Reinforcement Learning：** 透過 Isaac Lab 訓練 AI Agent 的行為與控制策略。
 4. **Digital Twin：** 透過 Omniverse 建立設備、產線及工廠的數位分身。
@@ -65,11 +65,11 @@ Cosmos 是 NVIDIA 用於 Physical AI 的生成式世界模型（World Foundation
 - World Model
 - Video Model
 
-與傳統規則式模擬不同，World Model 的目標是讓 AI 學習物理世界的運作方式，理解場景、物體及環境的變化，並生成可能發生的未來情境。
+與傳統規則式模擬不同，World Model 的目標是讓 AI 學習物理世界的運作方式，瞭解情境、物體及環境的變化，並生成可能發生的未來情境。
 
 ### 技術應用
 
-以半導體設備為例，未來可以利用設備資料建立訓練環境，讓 AI 理解：
+以半導體設備為例，未來可以利用設備資料建立訓練環境，讓 AI 瞭解：
 
 - EFEM（Equipment Front End Module）
 - Stocker
@@ -79,15 +79,15 @@ Cosmos 是 NVIDIA 用於 Physical AI 的生成式世界模型（World Foundation
 - Alarm
 - Maintenance
 
-透過大量模擬與生成資料，訓練 AI 理解設備運作與異常情境。
+透過大量模擬與生成資料，訓練 AI 瞭解設備運作與異常情境。
 
 ### 技術風險
 
 **第一：領域資料不足。**
 
-通用世界模型不代表已經理解特定工業設備的物理特性及製程邏輯。
+通用世界模型不代表已經瞭解特定工業設備的物理特性及製程邏輯。
 
-如果缺乏真實設備資料，AI 可能無法正確理解設備的特殊行為。
+如果缺乏真實設備資料，AI 可能無法正確瞭解設備的特殊行為。
 
 **第二：Synthetic Data 的代表性。**
 
@@ -127,11 +127,11 @@ Omniverse 是 NVIDIA 的 3D 模擬與數位分身平台。
 - PhysX Physics Engine
 - Workflow Integration
 
-Omniverse 可以整合不同來源的 3D 模型、設備 CAD、機械結構及工廠場景，建立統一的虛擬環境。
+Omniverse 可以整合不同來源的 3D 模型、設備 CAD、機械結構及工廠情境，建立統一的虛擬環境。
 
 ### 技術應用
 
-以 EFEM 為例，可以將以下元件整合至同一個虛擬場景：
+以 EFEM 為例，可以將以下元件整合至同一個虛擬情境：
 
 - Load Port
 - Robot
@@ -142,7 +142,7 @@ Omniverse 可以整合不同來源的 3D 模型、設備 CAD、機械結構及�
 - Process Module
 - Controller
 
-透過 Digital Twin，企業可以在實際設備建置之前，先進行虛擬場景驗證。
+透過 Digital Twin，企業可以在實際設備建置之前，先進行虛擬情境驗證。
 
 例如：
 
@@ -155,7 +155,7 @@ Omniverse 可以整合不同來源的 3D 模型、設備 CAD、機械結構及�
 
 ### 重要技術限制：Real-Time 的定義
 
-Omniverse 所強調的 Real-Time，通常是指場景的即時互動及視覺呈現。
+Omniverse 所強調的 Real-Time，通常是指情境的即時互動及視覺呈現。
 
 例如：
 
@@ -176,10 +176,10 @@ Omniverse 所強調的 Real-Time，通常是指場景的即時互動及視覺呈
 ### 技術風險
 
 1. CAD 模型與實際設備的差異。
-2. 大型 3D 場景的 GPU / VRAM 需求。
+2. 大型 3D 情境的 GPU / VRAM 需求。
 3. 不同軟體與設備模型的整合成本。
 4. OpenUSD、API 及軟體版本變更。
-5. 長期維護及場景同步成本。
+5. 長期維護及情境同步成本。
 
 ### 顧問評估
 
@@ -554,9 +554,9 @@ Sim-to-Real 是本次評估中最重要的風險項目。
 |---|---|
 | 小型團隊 | RTX 4080、64GB RAM |
 | 大型專案 | RTX 6000 Ada、48GB VRAM |
-| 更大型場景 | RTX PRO 6000 Blackwell、256GB RAM |
+| 更大型情境 | RTX PRO 6000 Blackwell、256GB RAM |
 
-Omniverse 的實際硬體需求與場景複雜度、CAD 模型數量、即時渲染及多人協作方式有關。
+Omniverse 的實際硬體需求與情境複雜度、CAD 模型數量、即時渲染及多人協作方式有關。
 
 ## 5.3 RL Training 硬體成本
 
@@ -594,7 +594,7 @@ Physical AI 的真正成本不只是硬體。
 7. 軟體整合與維護。
 8. 專業工程師人力。
 
-原圖估計，Omniverse 大型場景可能需要：
+原圖估計，Omniverse 大型情境可能需要：
 
 - 2–5 人。
 - 6–12 個月。
@@ -733,7 +733,7 @@ Cosmos、Omniverse、Isaac Sim、Isaac Lab 等技術，可以形成從 World Mod
 
 **2. 技術整合不代表工業應用已經成熟。**
 
-每個技術元件都需要針對特定設備及應用場景進行驗證。
+每個技術元件都需要針對特定設備及應用情境進行驗證。
 
 **3. Sim-to-Real 是最重要的技術風險。**
 

@@ -1093,7 +1093,7 @@ This Agreement may be executed in one or more counterparts, including scanned co
 
 ## 簽署頁 | SIGNATURE PAGE
 
-雙方確認已閱讀、理解並同意本契約全部條款，並由下列授權代表簽署。
+雙方確認已閱讀、瞭解並同意本契約全部條款，並由下列授權代表簽署。
 
 IN WITNESS WHEREOF, the Parties have caused this Agreement to be executed by their duly authorized representatives.
 
