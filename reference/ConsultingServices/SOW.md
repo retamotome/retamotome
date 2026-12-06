@@ -31,11 +31,11 @@ This Project aims to assist the Client in diagnosing current architectural bottl
 
 ## A.3 服務範圍 | Scope of Services
 
-1. **納入分析之目標系統與業務模組：** 本專案僅涵蓋以下指定範圍：`[例如：（1）核心訂單與交易狀態機模組；（2）會員權限與身分驗證介面；（3）帳務核對與資料一致性檢核機制]`。未列入本款之其他既有系統、周邊子系統或延伸業務流程，均不納入本專案分析範圍。  
-2. **顧問服務層級：** 甲方僅負責業務流程拆解、系統邊界定義、目標架構藍圖、核心資料庫結構（ERD）及關鍵 API 介面規格之設計與審查，不涉入程式碼撰寫、系統部署或日常維運（詳見第 A.10 條）。  
+**納入分析之目標系統與業務模組：** 本專案僅涵蓋以下指定範圍：`[例如：（1）核心訂單與交易狀態機模組；（2）會員權限與身分驗證介面；（3）帳務核對與資料一致性檢核機制]`。未列入本款之其他既有系統、周邊子系統或延伸業務流程，均不納入本專案分析範圍。    
+**顧問服務層級：** 甲方僅負責業務流程拆解、系統邊界定義、目標架構藍圖、核心資料庫結構（ERD）及關鍵 API 介面規格之設計與審查，不涉入程式碼撰寫、系統部署或日常維運（詳見第 A.10 條）。    
 
-1. **Designated Systems and Business Modules in Scope:** This Project is strictly limited to the following designated modules: `[e.g., (1) Core Order and Transaction State Machine Module; (2) Member Identity and Authentication Interfaces; and (3) Financial Reconciliation and Data Consistency Verification Mechanisms]`. Any legacy systems, peripheral subsystems, or extended business processes not listed herein are excluded from the scope of this Project.  
-2. **Advisory Service Level:** The Consultant's responsibilities are strictly confined to business process decomposition, system boundary definition, target architecture blueprinting, core Entity-Relationship Diagram (ERD) design, and key API interface specification and review, excluding coding, system deployment, and daily operations (see Section A.10).  
+**Designated Systems and Business Modules in Scope:** This Project is strictly limited to the following designated modules: `[e.g., (1) Core Order and Transaction State Machine Module; (2) Member Identity and Authentication Interfaces; and (3) Financial Reconciliation and Data Consistency Verification Mechanisms]`. Any legacy systems, peripheral subsystems, or extended business processes not listed herein are excluded from the scope of this Project.    
+**Advisory Service Level:** The Consultant's responsibilities are strictly confined to business process decomposition, system boundary definition, target architecture blueprinting, core Entity-Relationship Diagram (ERD) design, and key API interface specification and review, excluding coding, system deployment, and daily operations (see Section A.10).  
 
 
 ## A.4 交付成果 | Deliverables
@@ -117,14 +117,13 @@ This Project covers technology strategy, system analysis, and architectural spec
 
 ## A.11 特別約定 | Special Terms
 
-1. **會議次數與時長上限：** Phase 1 包含至多 `[2]` 場線上訪談會議，Phase 2 包含至多 `[2]` 場線上設計審查會議，每場會議上限 `[90]` 分鐘。  
-2. **修訂次數上限：** 每階段交付文件包含至多 `[2]` 次原範圍內之細節修訂。  
-3. **超額顧問費率：** 超出上述上限之額外會議、臨時技術諮詢或[需求變更](ChangeRequest.md)（CR），按每小時新臺幣 `[Hourly Rate]` 元整計費（每次最低以 1 小時起跳）。   
+**會議次數與時長上限：** Phase 1 包含至多 `[2]` 場線上訪談會議，Phase 2 包含至多 `[2]` 場線上設計審查會議，每場會議上限 `[90]` 分鐘。    
+**修訂次數上限：** 每階段交付文件包含至多 `[2]` 次原範圍內之細節修訂。    
+**超額顧問費率：** 超出上述上限之額外會議、臨時技術諮詢或[需求變更](ChangeRequest.md)（CR），按每小時新臺幣 `[Hourly Rate]` 元整計費（每次最低以 1 小時起跳）。    
 
-
-1. **Meeting Limits:** Phase 1 includes up to `[2]` online discovery sessions, and Phase 2 includes up to `[2]` online design review sessions, with each session capped at `[90]` minutes.  
-2. **Revision Limits:** Deliverables in each phase include up to `[2]` rounds of minor revisions within the original scope.  
-3. **Additional Consulting Rate:** Any additional meetings beyond the above allocation, ad-hoc technical advisory, or [Change Requests](ChangeRequest.md) (CR) shall be billed at NT$`[Hourly Rate]` per hour (subject to a 1-hour minimum per session).  
+**Meeting Limits:** Phase 1 includes up to `[2]` online discovery sessions, and Phase 2 includes up to `[2]` online design review sessions, with each session capped at `[90]` minutes.    
+**Revision Limits:** Deliverables in each phase include up to `[2]` rounds of minor revisions within the original scope.    
+**Additional Consulting Rate:** Any additional meetings beyond the above allocation, ad-hoc technical advisory, or [Change Requests](ChangeRequest.md) (CR) shall be billed at NT$`[Hourly Rate]` per hour (subject to a 1-hour minimum per session).   
 
 ## A.12 雙方確認 | Acceptance and Execution
 
