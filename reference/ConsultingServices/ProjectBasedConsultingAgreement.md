@@ -131,6 +131,16 @@ Each Party shall be responsible for its respective tax obligations under applica
 
 Except for deductions or withholding required by applicable law, the Client shall not deduct, offset, withhold, or otherwise reduce any payment due to the Consultant without the Consultant's prior written consent.
 
+### 2.10 客戶端延遲與專案暫停 | Client Delay and Project Suspension
+
+因乙方未於約定期限內提供必要資訊、系統存取權限、確認意見，或因乙方內部決策延宕，致甲方無法正常推進履約超過十（10）個工作日者，甲方得以書面通知乙方暫停受影響之專案作業並釋出原預留之服務檔期。
+
+If the Client fails to provide required information, system access, or formal feedback within the agreed timeframe, or delays internal decision-making for more than ten (10) Business Days, thereby preventing the Consultant from performing the Services, the Consultant may suspend the affected project work upon written notice and release the reserved capacity.
+
+專案重啟時，雙方應另行書面確認調整後之交付時程；如暫停期間超過三十（30）日曆日，甲方得依實際重啟評估成本另行報價重啟啟動費。暫停期間不影響乙方對已完成里程碑應負之付款義務。
+
+Upon resumption of the project, the Parties shall agree in writing on an adjusted delivery schedule. If the suspension exceeds thirty (30) calendar days, the Consultant may charge a reasonable restart fee based on re-onboarding effort. Any such suspension shall not relieve the Client of its payment obligations for completed milestones.
+
 ---
 
 ## 第三條　顧問服務範圍  <br>Article 3 – Scope of Consulting Services
@@ -171,11 +181,16 @@ The Consultant's obligations shall be strictly limited to the Services expressly
 
 Unless expressly specified in the applicable [SOW](SOW.md), the Services shall not include software development, system implementation, product manufacturing, deployment, maintenance, on-site support, or other engineering execution activities.
 
-### 3.4 額外服務 | Additional Services
 
-乙方如要求超出原[工作說明書](SOW.md)範圍之服務，雙方應另行協議服務內容、費用、時程及交付成果。
+### 3.4 額外服務與需求變更（Change Request） | Additional Services and Change Requests
 
-Any services requested by the Client beyond the scope of the applicable [SOW](SOW.md) shall be treated as Additional Services and shall require separate written agreement regarding scope, fees, schedule, and Deliverables.
+除個別[工作說明書](SOW.md)另有約定外，每項交付成果包含至多二（2）次基於原定服務範圍內之文字或細節修訂。超出前述修訂次數，或涉及新增業務流程、變更已書面確認之架構設計與假設、第三方系統額外整合或其他超出原[工作說明書](SOW.md)範圍之要求，均構成[需求變更](ChangeRequest.md)（Change Request, "CR"）。
+
+Unless otherwise specified in the applicable [SOW](SOW.md), each Deliverable includes up to two (2) rounds of minor text or detail revisions within the original scope. Any revisions exceeding this limit, or any request involving new business processes, modifications to previously confirmed architectural designs or assumptions, additional third-party integrations, or work outside the original SOW scope, shall constitute a [Change Request](ChangeRequest.md) ("CR").
+
+任何需求變更均須經雙方另行簽署書面[變更單](ChangeRequest.md)（CR），載明調整後之服務內容、額外顧問費用（原則上按 [工作說明書](工作說明書.md) 所載之超額顧問小時費率或雙方議定之專案變更費率計收）及順延之交付時程後，甲方始負執行義務。
+
+All Change Requests require a mutually executed written [CR](ChangeRequest.md) specifying the revised scope, additional consulting fees (calculated based on the hourly rate stated in the [SOW](SOW.md) or a mutually agreed CR rate), and adjusted delivery timelines before the Consultant is obligated to perform such work.
 
 ### 3.5 專業判斷基礎 | Basis of Professional Judgment
 
@@ -221,19 +236,35 @@ The Consultant shall perform the Services in accordance with the project objecti
 
 The Consultant shall independently determine the working methods, schedule, and procedures necessary to perform the Services, subject to the agreed project milestones and delivery deadlines.
 
-### 4.3 遠端溝通 | Remote Communication
+### 4.3 單一決策窗口 | Single Point of Contact
+
+乙方應於個別[工作說明書](SOW.md)中指定一（1）名具實質決策權限之代表作為單一聯絡窗口。甲方僅接受該指定窗口所確認之需求、變更指示及驗收意見；因乙方內部多頭意見或未經該窗口確認之指示所生之重工，均視為[需求變更](ChangeRequest.md)（CR）。
+
+The Client shall designate one (1) authorized representative with decision-making authority as the Single Point of Contact ("SPOC") in the applicable [SOW](SOW.md). The Consultant shall act solely upon requirements, change instructions, and acceptance decisions confirmed by the SPOC. Any rework arising from conflicting internal opinions or unconfirmed requests shall be treated as a [Change Request](ChangeRequest.md) ("CR").
+
+### 4.4 溝通原則與會議上限 | Communication Protocol and Meeting Limits
+
+雙方日常協作以非同步書面溝通（電子郵件或指定專案文件）為主；即時通訊軟體僅供緊急聯絡或進度提醒，不作為正式需求變更或指令傳達之依據。
+
+Day-to-day collaboration shall primarily be conducted via asynchronous written communication (email or designated project documentation). Instant messaging tools shall be used solely for urgent notifications or scheduling reminders and shall not constitute formal requirements or change instructions.
+
+各專案所包含之線上會議次數與單次時長上限，依個別[工作說明書](SOW.md)約定為準。乙方應於會議前至少二十四（24）小時提供明確議程；無議程之會議甲方得予婉拒。超出[工作說明書](SOW.md)約定上限之額外會議，按[工作說明書](SOW.md)所載之超額顧問小時費率另行計費（每次最低以一（1）小時起跳）。
+
+The number and maximum duration of online meetings included in each project shall be governed by the applicable [SOW](SOW.md). The Client shall provide a clear agenda at least twenty-four (24) hours prior to each meeting; the Consultant may decline meetings without an agenda. Any meetings exceeding the [SOW](SOW.md) allocation shall be billed separately at the hourly consulting rate specified in the [SOW](SOW.md) (subject to a one (1) hour minimum per session).
+
+### 4.5 遠端溝通 | Remote Communication
 
 雙方得透過電子郵件、視訊會議、電子文件及其他雙方同意之遠端協作工具進行溝通及專案管理。
 
 The Parties may communicate and coordinate project activities through email, video conferencing, electronic documents, and other mutually agreed remote collaboration tools.
 
-### 4.4 無固定工時義務 | No Fixed Working Hours
+### 4.6 無固定工時義務 | No Fixed Working Hours
 
 除[工作說明書](SOW.md)另有約定外，甲方無提供固定每日工作時數、出勤、常駐或待命服務之義務。
 
 Unless otherwise specified in the applicable [SOW](SOW.md), the Consultant shall not be subject to fixed daily working hours, attendance requirements, residency obligations, or standby requirements.
 
-### 4.5 內部工作文件 | Internal Working Materials
+### 4.7 內部工作文件 | Internal Working Materials
 
 除雙方另有書面約定外，甲方無須提供未列為正式交付成果之研究筆記、草稿、內部分析過程、工作底稿或其他內部文件。
 
@@ -889,9 +920,10 @@ Termination of an individual project shall be governed by the termination provis
 
 ### 18.3 專案終止費用結算 | Project Fee Settlement
 
-專案提前終止時，乙方仍應支付截至終止生效日已完成之工作、已交付成果及已發生之合理必要費用。
+契約或[工作說明書](SOW.md)終止時，乙方應就甲方於終止生效日前已完成之階段里程碑，以及進行中階段之實際已投入比例或時數，依約定費率結清全額報酬；甲方已收取之專案啟動款或階段預付款不予退還。
 
-Upon early termination of a project, the Client shall remain responsible for payment of all Services performed, Deliverables completed, and reasonable expenses incurred up to the effective termination date.
+Upon termination of this Agreement or an [SOW](SOW.md), the Client shall pay in full for all milestones completed prior to the effective date of termination, plus a pro-rata fee or hourly charge for work performed in any active phase. Any initial or phase advance payments already received by the Consultant shall be non-refundable.
+
 
 ### 18.4 預付款處理 | Treatment of Advance Payments
 
