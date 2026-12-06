@@ -333,11 +333,11 @@ Either Party may propose changes to the project objectives, scope, Deliverables,
 
 The Consultant shall assess the impact of the proposed change on the project scope, resource requirements, delivery schedule, and fees.
 
-### 7.3 變更確認 | Written Change Order
+### 7.3 變更確認 | Written Change Request
 
-任何專案變更均應經雙方書面確認，必要時以修訂[工作說明書](SOW.md)或另行簽署之變更單（Change Order）辦理。
+任何專案變更均應經雙方書面確認，必要時以修訂[工作說明書](SOW.md)或另行簽署之變更單（Change Request）辦理。
 
-No project change shall become effective unless approved in writing by both Parties through an amended [SOW](SOW.md) or a separate Change Order.
+No project change shall become effective unless approved in writing by both Parties through an amended [SOW](SOW.md) or a separate Change Request.
 
 ### 7.4 未經核准之工作 | Unauthorized Work
 
@@ -1105,9 +1105,9 @@ IN WITNESS WHEREOF, the Parties have caused this Agreement to be executed by the
 
 ## 附錄 | Appendix   
 
-* [顧問服務與報價單 | Consulting Service Proposal & Fee Schedule](Quotation.md)   
+* [顧問服務與報價單 | Consulting Services Quotation](Quotation.md)   
 * [專案工作說明書 | STATEMENT OF WORK (SOW)](SOW.md)  
-* [專案變更單｜PROJECT CHANGE ORDER](ChangeOrder.md)  
+* [專案變更單｜PROJECT CHANGE REQUEST](ChangeRequest.md)  
 * [交付成果授權及使用條款 | Deliverables License and Usage Terms](LicenseUsageRights.md)   
 
 

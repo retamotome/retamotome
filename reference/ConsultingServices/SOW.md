@@ -3,9 +3,13 @@
 
 [![Consulting Service](../img/ConsultingTeamBanner.png)](Quotation.md)  
 
-本附件為 [RETA 專案型獨立技術策略與系統架構顧問服務合約](ProjectBasedConsultingAgreement.md) 之一部分。
+本附件為 [RETA 專案型獨立技術策略與系統架構顧問服務合約](ProjectBasedConsultingAgreement.md) 之一部分。  
+This Statement of Work ("SOW") forms an integral part of the [RETA Project-Based Independent Technology Strategy and System Architecture Consulting Master Services Agreement](ProjectBasedConsultingAgreement.md).  
 
-This Statement of Work ("SOW") forms an integral part of the [RETA Project-Based Independent Technology Strategy and System Architecture Consulting Master Services Agreement](ProjectBasedConsultingAgreement.md).
+> [!note]  
+> 機密與使用限制 | Confidentiality & Restricted Use  
+> 工作說明書（SOW）及其所載之定價結構、點數制度、架構方法論與分析框架，均屬顧問方之專有商業機密與智慧財產權（Proprietary & Confidential）。本文件僅供委託方評估及執行「[專案名稱]」之內部專用途徑使用；未經顧問方事前書面同意，不得向任何第三方揭露、轉發、重製或用於其他專案。  
+> This Statement of Work (SOW), including its pricing structure, consulting points model, architectural methodologies, and analytical frameworks, constitutes the Consultant's proprietary and confidential information. It is provided solely for the Client's internal evaluation and execution of "[Project Name]" and may not be disclosed, distributed, reproduced, or used for any other purpose without the Consultant's prior written consent.   
 
 ## A.1 專案基本資料 | Project Information
 
@@ -40,11 +44,11 @@ English: ________________________________________________
 
 ## A.5 專案里程碑 | Project Milestones
 
-| 里程碑 | 工作內容 | 預定日期 | 付款比例 |
-|---|---|---|---:|
-| M1 | 專案啟動 | ______ | 40% |
-| M2 | 中期成果 | ______ | 40% |
-| M3 | 最終成果 | ______ | 20% |
+| **專案階段<br>Project Phase** | **核心交付物（不含工程實作）<br>Core Deliverables (Excl. Engineering Implementation)** | **階段報酬<br>Phase Fee** | **請款與付款節點<br>Invoicing & Payment Milestones** |
+| :--- | :--- | :--- | :--- |
+| **Phase 1：系統診斷與需求收斂**<br>System Assessment & Scope Alignment | 1. 現況架構與痛點診斷報告（As-Is Analysis）<br>2. 系統邊界與業務範圍定義書（Scope Definition）<br>3. 核心風險評估與可行性建議<br><br>1. As-Is Architecture & Pain-Point Analysis Report<br>2. System Boundary & Scope Definition Document<br>3. Core Risk Assessment & Feasibility Recommendations | **`[30%]`**<br>NT$`[Amount]` | SOW 簽署後甲方開立 50% 啟動款請款文件，乙方於收訖後十四（14）日曆日內付款；甲方交付本階段文件並完成說明會議後開立 50% 尾款請款文件，乙方於收訖後十四（14）日曆日內付款。<br><br>Upon SOW execution, the Consultant issues an invoice for 50% initiation payment, payable by the Client within fourteen (14) calendar days after receipt; upon Phase 1 deliverable delivery and briefing session, the Consultant issues an invoice for the remaining 50%, payable within fourteen (14) calendar days after receipt. |
+| **Phase 2：目標架構與規格設計**<br>Target Architecture & Specification Design | 1. 目標系統架構藍圖（To-Be Architecture）<br>2. 核心資料流與資料庫結構設計（ERD）<br>3. 關鍵 API 介面規格與資料一致性驗證規範（含 Checksum / 容錯機制）<br><br>1. To-Be System Architecture Blueprint<br>2. Core Data Flow & Entity-Relationship Diagram (ERD)<br>3. Key API Interface Specifications & Data Consistency Verification Standards (including Checksum / Fault-Tolerance Mechanisms) | **`[50%]`**<br>NT$`[Amount]` | Phase 2 啟動前甲方開立 50% 階段款請款文件，乙方於收訖後十四（14）日曆日內付款；甲方交付完整規格書並通過設計審查會議後開立 50% 尾款請款文件，乙方於收訖後十四（14）日曆日內付款。<br><br>Prior to Phase 2 commencement, the Consultant issues an invoice for 50% of the Phase 2 fee, payable within fourteen (14) calendar days after receipt; upon delivery of complete specifications and completion of the design review session, the Consultant issues an invoice for the remaining 50%, payable within fourteen (14) calendar days after receipt. |
+| **Phase 3：技術轉移與架構監工（選配）**<br>Knowledge Transfer & Architecture Governance (Optional) | 1. 開發團隊技術交接說明會（1 場）<br>2. 關鍵里程碑架構合規性抽檢（上限 `[X]` 次）<br><br>1. Engineering Team Knowledge Transfer Session (1 session)<br>2. Key Milestone Architecture Compliance Reviews (up to `[X]` reviews) | **`[20%]`**<br>NT$`[Amount]` | 本階段自啟動日起算 `[30]` 個日曆天內有效，屆期未使用完畢之額度自動結清；驗收後甲方開立請款文件，乙方於收訖後十四（14）日曆日內付清全額。<br><br>This phase remains valid for `[30]` calendar days from commencement, with any unused allocation deemed settled automatically upon expiration; upon acceptance, the Consultant issues an invoice payable within fourteen (14) calendar days after receipt. |
 
 ## A.6 驗收標準 | Acceptance Criteria
 
@@ -58,17 +62,14 @@ Acceptance Period: Seven (7) Business Days following delivery.
 
 ## A.7 專案費用 | Project Fees
 
-專案總價：新臺幣 NT$ __________________
+本專案總顧問報酬為新臺幣（以下同）`[總金額]` 元整（`[含稅 / 未稅；若為個人勞務報酬，則依中華民國稅法規定辦理所得稅及二代健保補充保費代扣繳]`），依本工作說明書（SOW）約定之階段性里程碑分期請款與付款，並受[主合約](ProjectBasedConsultingAgreement.md)第 2.4 條（請款文件收訖後十四（14）日曆日內付款）及第 3.3 條（不包含工程實作）規範；除另有書面約定外，前一階段驗收並完成付款後，始啟動下一階段作業。  
 
-Project Fee: NT$ __________________
+The total consulting fee for this Project under this Statement of Work ("SOW") shall be NT$`[Total Amount]` (`[tax-inclusive / tax-exclusive; if compensated as individual professional service income, subject to income tax and second-generation National Health Insurance (NHI) supplementary premium withholdings in accordance with the tax laws of the Republic of China (Taiwan)]`), payable by project milestone subject to Section 2.4 (payment within fourteen (14) calendar days after receipt of invoice) and Section 3.3 (exclusion of engineering implementation) of the  [MSA](ProjectBasedConsultingAgreement.md). Unless otherwise agreed in writing, work on each subsequent phase shall commence only after the preceding phase has been accepted and paid in full.  
 
-幣別 / Currency: __________________
-
-稅務處理 / Tax Treatment: __________________
 
 ## A.8 付款條件 | Payment Terms
 
-依[主合約](ProjectBasedConsultingAgreement.md)第二條及本 SOW 約定辦理。
+依[主合約](ProjectBasedConsultingAgreement.md)第二條及本 SOW 約定辦理。  
 
 Payment shall be made in accordance with Article 2 of the [MSA](ProjectBasedConsultingAgreement.md) and this SOW.
 
@@ -99,6 +100,12 @@ The Parties acknowledge and agree that this SOW is subject to all applicable ter
 | **甲方 Consultant** | **乙方 Client** |
 | --- | --- |
 | 姓名 Name: 潘貞元 Pan, Jen-Yuan<br>簽署 Signature:<br>日期 Date: | 公司名稱 Company Name:<br>授權代表 Authorized Representative:<br>職稱 Title:<br>簽署 Signature:<br>日期 Date: |
+
+
+> [!note]  
+> 機密與使用限制 | Confidentiality & Restricted Use  
+> 工作說明書（SOW）及其所載之定價結構、點數制度、架構方法論與分析框架，均屬顧問方之專有商業機密與智慧財產權（Proprietary & Confidential）。本文件僅供委託方評估及執行「[專案名稱]」之內部專用途徑使用；未經顧問方事前書面同意，不得向任何第三方揭露、轉發、重製或用於其他專案。  
+> This Statement of Work (SOW), including its pricing structure, consulting points model, architectural methodologies, and analytical frameworks, constitutes the Consultant's proprietary and confidential information. It is provided solely for the Client's internal evaluation and execution of "[Project Name]" and may not be disclosed, distributed, reproduced, or used for any other purpose without the Consultant's prior written consent.   
 
 ---
 

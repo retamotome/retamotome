@@ -213,28 +213,33 @@ The consulting capacity may include, without limitation:
 （七）其他為提供本契約約定顧問服務所合理必要之工作。  
 （ｇ）Other activities reasonably necessary for performance of the Services.  
 
+### 四、顧問會議規範 | Section 4.4 Advisory Session Rules  
 
-### 四、超額服務 | Section 4.4 Additional Consulting Services  
+凡乙方召集或雙方約定進行之技術諮詢、架構討論及審查會議，均計入顧問服務投入並依《[顧問服務與報價單](Quotation.md)》之標準扣除當月顧問點數。乙方應於會議前至少二十四（24）小時提供明確議程及待決事項清單；未提供議程或非屬緊急之臨時會議召喚，甲方得視排程延後或拒絕之。會議次數上限、單次時長及超額計費方式，依《[顧問服務與報價單](Quotation.md)》之約定辦理。  
+All technical consultations, architectural discussions, and review sessions requested by the Client or mutually scheduled by the Parties shall be counted toward service utilization and deducted from the monthly consulting points in accordance with the [Consulting Services Quotation](Quotation.md). The Client shall provide a clear agenda and list of items for decision at least twenty-four (24) hours prior to any scheduled session. The Consultant may defer or decline ad-hoc meeting requests lacking an agenda or non-urgent urgency. Session caps, duration limits, and overage billing shall be governed by the [Consulting Services Quotation](Quotation.md).  
+
+
+### 五、超額服務 | Section 4.5 Additional Consulting Services  
 
 乙方如需要甲方超出每月服務額度提供服務，應事前取得甲方同意，超出部分之報酬及時程由雙方另行確認。  
 Any request for services exceeding the monthly consulting capacity shall be subject to the Consultant's prior approval. Additional fees, schedules, and resource commitments shall be separately agreed upon by the Parties.  
 
-### 五、接受額外工作之自主權 | Section 4.5 Discretion to Accept Additional Work    
+### 六、接受額外工作之自主權 | Section 4.6 Discretion to Accept Additional Work    
 
 甲方無義務接受未經事前確認之額外工作；如甲方同意接受，雙方應於工作開始前確認工作範圍及預估投入。  
 The Consultant shall have no obligation to accept work that has not been approved in advance. Where such work is accepted, the Parties shall first agree on the applicable scope, expected effort, and related commercial terms.  
 
-### 六、額度不得累積 | Section 4.6 No Rollover of Unused Capacity    
+### 七、額度不得累積 | Section 4.7 No Rollover of Unused Capacity    
 
 除雙方另有書面約定外，當月未使用之服務額度不得自動累積至次月。  
 Unless otherwise agreed in writing, unused consulting capacity shall expire at the end of the applicable month and shall not roll over to subsequent months.  
 
-### 七、服務紀錄 | Section 4.7 Service Records    
+### 八、服務紀錄 | Section 4.8 Service Records    
 
 甲方得以服務紀錄、會議紀錄、分析文件、研究成果、電子郵件、工作紀錄或其他合理方式記錄實際提供之顧問服務內容。  
 The Consultant may maintain reasonable records of services performed, including meeting records, research materials, analyses, email communications, working notes, project documentation, and similar evidence of consulting activities.  
 
-### 八、內部工作文件 | Section 4.8 Internal Working Materials    
+### 九、內部工作文件 | Section 4.9 Internal Working Materials    
 
 除雙方另有約定外，甲方無須提供與最終交付成果無直接關係之個人工作筆記、草稿、內部分析過程或其他內部工作資料。  
 Unless otherwise agreed in writing, the Consultant shall have no obligation to disclose personal notes, preliminary drafts, internal analyses, working papers, research methodologies, or other internal materials that are not expressly identified as deliverables.  
@@ -1419,7 +1424,7 @@ Each Party agrees that any approval, confirmation, consent, instruction, or othe
 
 ## 附錄 | Appendix   
 
-* [顧問服務與報價單 | Consulting Service Proposal & Fee Schedule](Quotation.md)   
+* [顧問服務與報價單 | Consulting Services Quotation](Quotation.md)   
 * [交付成果授權及使用條款 | Deliverables License and Usage Terms](LicenseUsageRights.md)   
 
 
