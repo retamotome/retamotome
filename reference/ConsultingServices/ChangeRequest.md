@@ -9,7 +9,7 @@
 
 ---
 
-## 一、當事人及[主契約](ProjectBasedConsultingAgreement.md) | PARTIES AND MASTER AGREEMENT
+## 一、當事人及主契約 | PARTIES AND MASTER AGREEMENT
 
 本專案變更單（以下稱「本變更單」）由下列雙方依據既有之《[RETA 獨立技術策略與系統架構顧問服務契約](ProjectBasedConsultingAgreement.md)》（以下稱「[主契約](ProjectBasedConsultingAgreement.md)」）共同簽署：
 
