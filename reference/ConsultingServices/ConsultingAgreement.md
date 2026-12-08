@@ -258,19 +258,19 @@ To schedule an online or in-person meeting, the Client's SPOC shall provide a cl
 
 所有經確認召開之會議（包含需求訪談、架構審查、技術討論及廠商三方會議）均計入月度顧問服務額度並依下列基準扣抵點數（具體點數換算詳見《[顧問服務與報價單](Quotation.md)》）：  
 
-* 基準時長扣點： 每場會議以六十（60）分鐘為一計算單位，扣抵一（1）點；單場會議實際時間未滿六十（60）分鐘者，仍以一（1）計算單位（即 1 點）計扣。  
+* 基準時長扣點： 每場會議以六十（60）分鐘為一計算單位，扣抵五（5）點；單場會議實際時間未滿六十（60）分鐘者，仍以一（1）計算單位（即 5 點）計扣。  
 
 * 超時加扣規則： 單場會議如逾越六十（60）分鐘，每逾三十（30）分鐘（未滿三十（30）分鐘者以三十（30）分鐘計）加扣零點五（0.5）點；甲方亦得因後續行程安排，於原定結束時間準時離席。  
 
-* 臨時取消或未出席： 乙方如於會議開始前一（1）個工作日內臨時取消、改期或無故未出席，該場會議仍視同已執行並照常扣抵基準點數（1 點）。  
+* 臨時取消或未出席： 乙方如於會議開始前一（1）個工作日內臨時取消、改期或無故未出席，該場會議仍視同已執行並照常扣抵基準點數（5 點）。  
 
 All confirmed meetings (including requirement interviews, architecture reviews, technical discussions, and third-party vendor calls) shall be deducted from the monthly consulting capacity in accordance with the following rules (see the [Consulting Services Quotation](Quotation.md) for the detailed point conversion schedule):  
 
-* Standard Session Deduction: Each meeting session shall be calculated in units of sixty (60) minutes, deducting one (1) consulting point per unit. Any session lasting less than sixty (60) minutes shall still be deducted as one (1) complete unit (1 consulting point).  
+* Standard Session Deduction: Each meeting session shall be calculated in units of sixty (60) minutes, deducting five (5) consulting point per unit. Any session lasting less than sixty (60) minutes shall still be deducted as one (1) complete unit (5 consulting point).  
 
 * Overtime Deduction: If a meeting extends beyond sixty (60) minutes, an additional zero point five (0.5) consulting point shall be deducted for each subsequent thirty (30)-minute block (with any partial block rounded up to a full thirty (30)-minute block). The Consultant also reserves the right to conclude participation at the originally scheduled end time due to prior commitments.  
 
-* Late Cancellation or No-Show: If the Client cancels, reschedules, or fails to attend a confirmed meeting within one (1) business day prior to the scheduled start time, the session shall be deemed utilized and the standard unit point (1 consulting point) shall be deducted in full.  
+* Late Cancellation or No-Show: If the Client cancels, reschedules, or fails to attend a confirmed meeting within one (1) business day prior to the scheduled start time, the session shall be deemed utilized and the standard unit point (5 consulting point) shall be deducted in full.  
 
 ### 十三、單月會議額度上限與保留｜Section 4.13 Monthly Cap on Meeting Allocation
 

@@ -1045,7 +1045,7 @@ This Agreement is executed in both Chinese and English. In the event of any inco
 
 This Agreement, together with all applicable [SOW](SOW.md)s, constitutes the entire agreement between the Parties with respect to the Services and supersedes all prior oral or written agreements concerning the same subject matter.
 
-### 22.2 主合約與[工作說明書](SOW.md)之關係 | Order of Precedence
+### 22.2 主合約與工作說明書 | Order of Precedence
 
 如本契約與個別[工作說明書](SOW.md)內容有牴觸，原則上以本契約為準；但[工作說明書](SOW.md)如明確指出特定條款之變更或例外，且經雙方授權代表簽署者，就該專案以[工作說明書](SOW.md)之明確約定為準。
 
