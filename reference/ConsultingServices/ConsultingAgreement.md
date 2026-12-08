@@ -10,6 +10,9 @@ Consultant: Pan, Jen-Yuan （the "Consultant"）
 乙方：______________________（以下稱「乙方」）  
 Client: ______________________ （the "Client"）  
 
+單一決策窗口: `[ Name / Title / Email]`（以下稱「單一窗口」）  
+Client Single Point of Contact: `[ Name / Title / Email]` ("the SPOC")   
+
 ---
 
 ## 前言 | RECITALS
@@ -213,36 +216,91 @@ The consulting capacity may include, without limitation:
 （七）其他為提供本契約約定顧問服務所合理必要之工作。  
 （ｇ）Other activities reasonably necessary for performance of the Services.  
 
-### 四、顧問會議規範 | Section 4.4 Advisory Session Rules  
-
-凡乙方召集或雙方約定進行之技術諮詢、架構討論及審查會議，均計入顧問服務投入並依《[顧問服務與報價單](Quotation.md)》之標準扣除當月顧問點數。乙方應於會議前至少二十四（24）小時提供明確議程及待決事項清單；未提供議程或非屬緊急之臨時會議召喚，甲方得視排程延後或拒絕之。會議次數上限、單次時長及超額計費方式，依《[顧問服務與報價單](Quotation.md)》之約定辦理。  
-All technical consultations, architectural discussions, and review sessions requested by the Client or mutually scheduled by the Parties shall be counted toward service utilization and deducted from the monthly consulting points in accordance with the [Consulting Services Quotation](Quotation.md). The Client shall provide a clear agenda and list of items for decision at least twenty-four (24) hours prior to any scheduled session. The Consultant may defer or decline ad-hoc meeting requests lacking an agenda or non-urgent urgency. Session caps, duration limits, and overage billing shall be governed by the [Consulting Services Quotation](Quotation.md).  
-
-
-### 五、超額服務 | Section 4.5 Additional Consulting Services  
+### 四、超額服務 | Section 4.4 Additional Consulting Services  
 
 乙方如需要甲方超出每月服務額度提供服務，應事前取得甲方同意，超出部分之報酬及時程由雙方另行確認。  
 Any request for services exceeding the monthly consulting capacity shall be subject to the Consultant's prior approval. Additional fees, schedules, and resource commitments shall be separately agreed upon by the Parties.  
 
-### 六、接受額外工作之自主權 | Section 4.6 Discretion to Accept Additional Work    
+### 五、接受額外工作之自主權 | Section 4.5 Discretion to Accept Additional Work    
 
 甲方無義務接受未經事前確認之額外工作；如甲方同意接受，雙方應於工作開始前確認工作範圍及預估投入。  
 The Consultant shall have no obligation to accept work that has not been approved in advance. Where such work is accepted, the Parties shall first agree on the applicable scope, expected effort, and related commercial terms.  
 
-### 七、額度不得累積 | Section 4.7 No Rollover of Unused Capacity    
+### 六、額度不得累積 | Section 4.6 No Rollover of Unused Capacity    
 
 除雙方另有書面約定外，當月未使用之服務額度不得自動累積至次月。  
 Unless otherwise agreed in writing, unused consulting capacity shall expire at the end of the applicable month and shall not roll over to subsequent months.  
 
-### 八、服務紀錄 | Section 4.8 Service Records    
+### 七、服務紀錄 | Section 4.7 Service Records    
 
 甲方得以服務紀錄、會議紀錄、分析文件、研究成果、電子郵件、工作紀錄或其他合理方式記錄實際提供之顧問服務內容。  
 The Consultant may maintain reasonable records of services performed, including meeting records, research materials, analyses, email communications, working notes, project documentation, and similar evidence of consulting activities.  
 
-### 九、內部工作文件 | Section 4.9 Internal Working Materials    
+### 八、內部工作文件 | Section 4.8 Internal Working Materials    
 
 除雙方另有約定外，甲方無須提供與最終交付成果無直接關係之個人工作筆記、草稿、內部分析過程或其他內部工作資料。  
 Unless otherwise agreed in writing, the Consultant shall have no obligation to disclose personal notes, preliminary drafts, internal analyses, working papers, research methodologies, or other internal materials that are not expressly identified as deliverables.  
+
+### 九、指定單一窗口 | Section 4.9 Designated Single Point of Contact
+乙方應指定一名具充分決策與確認權限之代表人作為「單一決策窗口」（以下稱「單一窗口」），負責需求提出、優先級排序、工作項目確認及相關事項之書面或正式對齊。乙方如欲更換單一窗口，應事先以書面通知甲方；於書面通知送達前，甲方得合理信賴原指定窗口之指示。  
+The Client shall designate one (1) representative with sufficient decision-making and approval authority as the "Single Point of Contact" (the "SPOC") responsible for submitting requests, prioritizing tasks, confirming scope or work items, and formally aligning on matters under this Agreement. Any change to the SPOC shall be notified to the Consultant in writing in advance; prior to receipt of such written notice, the Consultant may reasonably rely on instructions from the previously designated SPOC.  
+
+### 十、多頭指令與非授權窗口排除 | Section 4.10 Exclusion of Multiple or Unauthorized Contacts
+甲方僅受理經單一窗口確認之服務需求、議程與工作指示。乙方其他人員、部門主管、專案成員或外部協力廠商所提出之口頭意見、臨時要求、碎片化指令或未經單一窗口確認之變更，對甲方不生拘束力，亦不當然消耗甲方之月度顧問額度。如乙方內部不同人員提出相衝突之指示，甲方得暫緩處理，直至單一窗口以書面提供明確一致之指示為止。  
+The Consultant shall act only upon service requests, meeting agendas, and work instructions confirmed by the SPOC. Verbal opinions, ad-hoc requests, fragmented instructions, or unconfirmed changes raised by other personnel, department heads, project members, or third-party vendors of the Client shall not bind the Consultant nor automatically consume the Client's monthly consulting capacity. If conflicting instructions are given internally within the Client's organization, the Consultant may place the matter on hold until the SPOC provides clear and consistent instructions in writing.  
+
+### 十一、會前議程與前置準備｜Section 4.11 Pre-Meeting Agenda Requirement
+
+乙方如欲召開線上或實體會議，應由單一窗口最遲於會議開始前二十四（24）小時（遇例假日則順延至前一工作日）提供明確之會議議程、討論目標及具體問題清單。如未於前述期限內提供議程，或議程內容過於籠統致無法進行有效技術評估者，甲方有權婉拒出席、要求改以書面非同步方式回覆，或將會議延後至議程完備後再行召開；且該等延後不構成甲方之服務遲延。  
+To schedule an online or in-person meeting, the Client's SPOC shall provide a clear meeting agenda, discussion objectives, and specific list of questions at least twenty-four (24) hours prior to the scheduled start time (or on the preceding business day if the notice falls on a weekend or public holiday). If no agenda is provided within such timeframe, or if the agenda is too vague to permit meaningful technical evaluation, the Consultant reserves the right to decline attendance, respond asynchronously in writing instead, or postpone the meeting until a complete agenda is submitted. Any such postponement shall not constitute a delay or default by the Consultant.
+
+### 十二、會議點數扣抵與超時計算｜Section 4.12 Meeting Point Deduction and Overtime Calculation
+
+所有經確認召開之會議（包含需求訪談、架構審查、技術討論及廠商三方會議）均計入月度顧問服務額度並依下列基準扣抵點數（具體點數換算詳見《[顧問服務與報價單](Quotation.md)》）：  
+
+* 基準時長扣點： 每場會議以六十（60）分鐘為一計算單位，扣抵一（1）點；單場會議實際時間未滿六十（60）分鐘者，仍以一（1）計算單位（即 1 點）計扣。  
+
+* 超時加扣規則： 單場會議如逾越六十（60）分鐘，每逾三十（30）分鐘（未滿三十（30）分鐘者以三十（30）分鐘計）加扣零點五（0.5）點；甲方亦得因後續行程安排，於原定結束時間準時離席。  
+
+* 臨時取消或未出席： 乙方如於會議開始前一（1）個工作日內臨時取消、改期或無故未出席，該場會議仍視同已執行並照常扣抵基準點數（1 點）。  
+
+All confirmed meetings (including requirement interviews, architecture reviews, technical discussions, and third-party vendor calls) shall be deducted from the monthly consulting capacity in accordance with the following rules (see the [Consulting Services Quotation](Quotation.md) for the detailed point conversion schedule):  
+
+* Standard Session Deduction: Each meeting session shall be calculated in units of sixty (60) minutes, deducting one (1) consulting point per unit. Any session lasting less than sixty (60) minutes shall still be deducted as one (1) complete unit (1 consulting point).  
+
+* Overtime Deduction: If a meeting extends beyond sixty (60) minutes, an additional zero point five (0.5) consulting point shall be deducted for each subsequent thirty (30)-minute block (with any partial block rounded up to a full thirty (30)-minute block). The Consultant also reserves the right to conclude participation at the originally scheduled end time due to prior commitments.  
+
+* Late Cancellation or No-Show: If the Client cancels, reschedules, or fails to attend a confirmed meeting within one (1) business day prior to the scheduled start time, the session shall be deemed utilized and the standard unit point (1 consulting point) shall be deducted in full.  
+
+### 十三、單月會議額度上限與保留｜Section 4.13 Monthly Cap on Meeting Allocation
+
+為確保甲方保留充足之系統分析、研究與架構設計產出時間，乙方每月用於會議之顧問點數上限，原則上不得超過當月總顧問點數之百分之三十（30%）。如乙方當月會議需求超出前述上限，甲方得優先保留剩餘點數予核心分析與文件交付；乙方如仍需額外召開會議，應依超額服務費率另行計費或事先經甲方書面同意調整當月點數分配。  
+To ensure sufficient capacity for in-depth system analysis, research, and architecture deliverables, the consulting points allocated to meetings in any calendar month shall not exceed thirty percent (30%) of the total monthly consulting points. If the Client's meeting requests exceed this cap, the Consultant may prioritize remaining points for core analytical and deliverable work. Any additional meetings beyond the monthly cap shall be billed separately at the excess service rate or require the Consultant's prior written consent to reallocate monthly points.  
+
+### 十四、需求變更、點數超額與加急費率｜Section 4.14 Scope Changes, Excess Points, and Expedited Rates  
+
+**範圍內需求變更之吸收與順延**： 乙方單一窗口於服務過程中提出之需求變更，如仍屬本契約約定之顧問服務範疇，應依變更後之實際工作量重新估算並扣抵月度顧問點數，原定交付時程亦隨之合理順延。  
+**Absorption and Rescheduling of In-Scope Changes**: Where the Client's SPOC requests changes to requirements that remain within the general scope of consulting services under this Agreement, the required consulting points shall be re-estimated and deducted based on the revised workload, and the originally scheduled delivery timeline shall be extended accordingly.  
+
+**超額點數計費（1.2 倍）**： 如因需求變更或工作量增加致當月累計點數超出約定之月度上限，甲方得於通知乙方單一窗口並取得書面確認後，按《顧問服務與報價單》所載之「超額點數費率」（即原單點換算價格之 一．二（1.2）倍）另行計費；未經乙方確認加購超額點數前，甲方無義務執行超出當月點數額度之工作。   
+**Excess Point Billing (1.2x Multiplier)**: If requirement changes or increased workload cause cumulative monthly usage to exceed the agreed monthly point allocation, the Consultant may, upon notifying and obtaining written confirmation from the Client's SPOC, bill the excess usage at the Excess Point Rate specified in the Consulting Services Quotation (set at one point two times (1.2x) the standard per-point equivalent rate). Prior to the Client's confirmation to purchase excess points, the Consultant shall have no obligation to perform work exceeding the monthly point limit.   
+
+**加急處理費率（1.5 倍）**： 如乙方要求縮短合理交付時程，或要求甲方於非一般工作時間（含夜間、週末及國定假日）加急完成特定交付項目，經甲方同意承接者，該項目所耗用之點數或超額時數應按原基準之 一．五（1.5）倍 計算。   
+**Expedited Service Multiplier (1.5x Multiplier)**: If the Client requests an accelerated delivery schedule shorter than reasonable turnaround times, or requests the Consultant to perform urgent work outside normal business hours (including evenings, weekends, and public holidays), and the Consultant agrees to undertake such request, the points or excess hours consumed for such expedited work shall be calculated at one point five times (1.5x) the standard rate.  
+
+### 十五、客戶端配合遲延與排程順延｜Section 4.15 Client Delays and Schedule Adjustment  
+
+甲方提供顧問服務之時程，以乙方及時提供必要資料、系統資訊、存取權限及單一窗口明確決策為前提。如因乙方未及時提供資料、內部決策延宕或第三方廠商配合延誤，致工作進度停滯者：  
+
+* 交付時程自動順延： 相關交付期限按乙方遲延之日數自動順延，甲方不負任何遲延責任；如遲延超過十（10）個工作日，甲方得釋出原預留之工作檔期，並於乙方備齊資料後依當時排程重新安排。  
+
+* 月度顧問費與點數不遞延： 乙方遲延期間，本契約之月度顧問費仍應依約如期支付，且當月未實際使用之顧問點數仍依第 4.6 條規定於月底自動歸零，不得遞延至次月或要求折抵退費；跨月重啟或延續執行之工作，應計入實際執行月份之顧問點數額度。
+
+The Consultant's delivery schedule is contingent upon the Client's timely provision of necessary data, system information, access credentials, and clear decisions from the SPOC. Where progress is delayed due to the Client's failure to provide timely information, internal decision-making delays, or delays caused by the Client's third-party vendors:  
+
+* Automatic Schedule Extension: All affected delivery timelines shall automatically extend day-for-day for the duration of the Client's delay, and the Consultant shall bear no liability for such delay. If the delay exceeds ten (10) business days, the Consultant may release the reserved work slot and reschedule the task upon receipt of all required materials based on then-current availability.
+
+* No Fee Suspension or Point Rollover: During any period of Client delay, monthly consulting fees shall remain payable in full as scheduled, and any unused consulting points in that calendar month shall expire at month-end in accordance with Section 4.6 without rollover, credit, or refund. Work resumed or continued in a subsequent month shall be deducted from the consulting point allocation of the month in which the work is actually performed.
 
 ---
 
@@ -272,6 +330,11 @@ The Client may request reasonable clarifications, corrections, or modifications 
 
 如乙方提出之需求、修改、補充或新增工作已超出本契約原約定之服務範圍，雙方應另行書面確認服務內容、工時、時程及報酬後，始得執行。  
 If any request, modification, supplement, or additional work proposed by the Client falls outside the original scope of the Services under this Agreement, the Parties shall first mutually agree in writing upon the scope, estimated effort, schedule, and additional compensation before such work is performed.  
+
+### 六、交付成果修改與重做計點｜Section 5.6 Deliverable Revisions and Rework Point Deduction  
+
+甲方針對已交付之分析報告、架構藍圖、規格文件或其他顧問產出，如乙方提出文字修訂、內容調整、方向變更或推翻原已確認假設之重做要求（非因甲方明顯筆誤或計算錯誤所致者），均視為新增顧問服務投入，並依實際所需之研究、分析與修訂工作量照實扣抵當月顧問點數；本契約不提供無償修改次數。如因乙方大幅調整需求致需重新排程者，甲方得依當月剩餘點數及工作排程重新約定交付時間。  
+Any request by the Client to revise, adjust, redirect, or rework previously delivered analytical reports, architecture blueprints, specification documents, or other consulting deliverables—including changes arising from altered assumptions or reversed prior confirmations (excluding correction of manifest typographical or calculation errors made by the Consultant)—shall be treated as new consulting work and deducted from the monthly consulting points based on the actual effort required for research, analysis, and revision. No complimentary revision rounds are included under this Agreement. Where substantial rework requires rescheduling, the Consultant may establish a revised delivery timeline based on remaining monthly points and workload capacity.  
 
 ---
 

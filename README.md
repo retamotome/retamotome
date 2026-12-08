@@ -34,7 +34,10 @@
 ---
 
 ## Consulting Services | 顧問服務   
-* [Consulting Services Quotation | 顧問服務與報價單](./reference/ConsultingServices/Quotation.md)   
+
+| Service 服務 | Description 說明 | 
+|:-----|:-------|
+| <a href="./reference/ConsultingServices/Quotation.md" target="_blank"><image src="./reference/img/ConsultingTeamBanner.png" width="200"></a> | [Consulting Services Quotation｜顧問服務與報價單](./reference/ConsultingServices/Quotation.md) <br>本顧問服務旨在協助企業進行系統架構、技術方案及技術策略之分析與評估，提供客觀且專業之技術建議，以降低技術導入風險、提升系統整合效益，並支援企業之技術決策與長期發展規劃。<br>The consulting services are intended to support organizations in evaluating system architectures, technical solutions, and technology strategies. Independent and professional recommendations will be provided to reduce implementation risks, improve system integration effectiveness, and support both technical decision-making and long-term technology planning. |  
 
 ---
 

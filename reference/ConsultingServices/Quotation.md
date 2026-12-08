@@ -75,10 +75,6 @@ The consulting engagement is conducted on an independent and impartial basis, fo
 | Level 3｜專家顧問<br>Strategic Advisory & Expert Assessment | • 新興技術研究與評估<br>• 系統整合及技術風險分析<br>• 技術導入可行性分析<br>• 技術導入策略規劃<br>• 技術投資與風險分析<br>• 管理層決策支援<br>• Emerging technology evaluation<br>• Adoption strategy<br>• Investment assessment<br>• Executive advisory | • 專家評估報告<br>• 技術策略建議書<br>• Roadmap 規劃文件<br>• 導入效益與風險分析<br>• 高階簡報<br>• Strategy paper<br>• Implementation roadmap<br>• ROI analysis<br>• Executive presentation | NT\$ 9,000／小時<br>NT\$ 9,000／hr | 9 點／小時<br>9 Points／hr      |
 | Level 3｜解決方案架構設計<br>Solution Architecture Design | • 系統架構設計<br>• 技術架構<br>• 解決方案整合架構<br>• 架構圖設計<br>• 技術決策分析<br>• 架構路線圖<br>• System Architecture Design<br>• Technology Architecture<br>• Solution Integration Architecture<br>• Architecture Diagram Design<br>• Technical Decision Analysis<br>• Architecture Roadmap | • 原始架構圖<br>• 架構描述<br>• 模組和介面定義<br>• 技術選用建議<br>• 架構決策記錄<br>• Original Architecture Diagram<br>• Architecture Description<br>• Module & Interface Definition<br>• Technology Selection Recommendation<br>• Architecture Decision Records| NT\$ 9,000／小時<br>NT\$ 9,000／hr | 9 點／小時<br>9 Points／hr      |
 
-> [!note]  
-> **技術顧問會議規則 | Technical Advisory Session Rules**  
-> 每月包含之技術顧問會議上限為 2～4 次（每次上限 60 分鐘），依 Level 1 顧問諮詢（5 點／小時） 扣除當月顧問點數。會議須於會前 24 小時提供明確議程與待討論事項；若會議超時、臨時加開或超出當月點數額度，將按實際投入時間折算點數扣除，或依費率另行計費。  
-> Monthly technical advisory sessions are capped at 2–4 sessions per month (up to 60 minutes per session) and deducted from the monthly consulting points balance at the Level 1 Advisory rate (5 points/hour). A clear agenda and discussion list must be provided at least 24 hours in advance. Any session overtime, ad-hoc session, or usage exceeding the monthly point allocation will be deducted proportionally based on actual time spent or billed separately at the applicable rate.  
 ---
 
 ## 專案型服務 | Project-Based Services  
@@ -141,6 +137,11 @@ This allocation is provided as an example only. Actual consulting points may var
 
 - 2–4 次技術顧問會議  
  2–4 Technical Advisory Sessions  
+
+> [!note]  
+> **技術顧問會議規則 | Technical Advisory Session Rules**  
+> 每月包含之技術顧問會議上限為 2～4 次（每次上限 60 分鐘），依 Level 1 顧問諮詢（5 點／小時） 扣除當月顧問點數。會議須於會前 24 小時提供明確議程與待討論事項；若會議超時、臨時加開或超出當月點數額度，將按實際投入時間折算點數扣除，或依費率另行計費。  
+> Monthly technical advisory sessions are capped at 2–4 sessions per month (up to 60 minutes per session) and deducted from the monthly consulting points balance at the Level 1 Advisory rate (5 points/hour). A clear agenda and discussion list must be provided at least 24 hours in advance. Any session overtime, ad-hoc session, or usage exceeding the monthly point allocation will be deducted proportionally based on actual time spent or billed separately at the applicable rate.  
 
 - 系統架構評估報告  
  Systems Architecture Assessment Report  
