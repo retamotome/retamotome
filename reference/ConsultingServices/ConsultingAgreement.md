@@ -51,8 +51,8 @@ This Agreement is a fixed-term independent consulting services agreement. Upon e
 
 ### 一、顧問費用 | Section 2.1 Consulting Fee   
 
-顧問費用：每月顧問費用為新臺幣________元，契約期間共十二 (12) 個月。  
-As consideration for the Services, the Client shall pay the Consultant a consulting fee of NT$________ per month for a total engagement period of twelve （12）months.  
+顧問費用：每月顧問費用為新臺幣________元，契約期間共十二 (12) 個月。首月顧問費用應於本契約簽署後預先支付，作為甲方保留專屬服務產能及啟動前期盤點作業之對價；該款項一經支付，除本契約另有明確約定外，不予退還。   
+As consideration for the Services, the Client shall pay the Consultant a consulting fee of NT$________ per month for a total engagement period of twelve (12) months. The first month's consulting fee shall be paid in advance upon execution of this Agreement as consideration for reserving the Consultant's dedicated capacity and initiating onboarding activities, and shall be non-refundable once paid unless expressly provided otherwise herein.   
 
 ### 二、費用涵蓋範圍 | Section 2.2 Scope of Compensation   
 
@@ -64,8 +64,8 @@ The consulting fee represents compensation for:
  
 ### 三、付款方式及期限 | Section 2.3 Payment Method and Due Date   
 
-乙方應於每月二十（20）日前，以電匯方式將當月服務費用匯入甲方指定帳戶。   
-The Client shall remit the monthly service fee to the bank account designated by the Consultant no later than the twentieth (20th) day of each month.  
+乙方應於本契約簽署日起五（5）個工作日內（且不晚於服務實際啟動日前），將首月顧問費用匯入甲方指定帳戶；自第二個月起，乙方應於每月二十（20）日前，以電匯方式將當月服務費用匯入甲方指定帳戶。在甲方確認收到首月顧問費用前，甲方無開始提供任何顧問服務或保留服務額度之義務。   
+The Client shall remit the first month's consulting fee to the bank account designated by the Consultant within five (5) business days after the execution date of this Agreement (and in no event later than the service commencement date). Starting from the second month, the Client shall remit each subsequent monthly service fee to the designated bank account no later than the twentieth (20th) day of each month. The Consultant shall have no obligation to commence the Services or reserve consulting capacity until receipt of the first month's consulting fee is confirmed.    
 
 差旅費經甲方檢附相關憑證提出核銷申請，並經乙方確認後，乙方應於三十（30）日內完成支付。   
 The Client shall pay any reimbursable travel expenses within thirty (30) days after receipt and confirmation of the reimbursement claim submitted by the Consultant together with the relevant supporting documents.   
@@ -185,6 +185,9 @@ The monthly consulting fee is intended to secure the Consultant's availability, 
 Unless otherwise agreed, the Consultant shall provide Services during normal business hours. For non-urgent matters, the Consultant will use commercially reasonable efforts to respond within two (2) business days.  
 The Consultant shall have no obligation to provide services during evenings, weekends, or public holidays unless expressly agreed otherwise.  
 
+首月之服務起始日如非該曆月第一日，除雙方另有書面約定外，首月顧問點數按該月實際服務日數比例計算（四捨五入至整數點），或依雙方確認之首月啟動排程另行約定。  
+If the service commencement date in the first month is not the first day of that calendar month, the consulting points for the first month shall be prorated based on the actual number of service days remaining in that month (rounded to the nearest whole point), unless otherwise agreed in writing.  
+
 ### 二、顧問額度之性質 | Section 4.2 Nature of Consulting Capacity
 
 前項服務額度並非固定出勤工時，而係作為雙方衡量顧問服務投入及超額服務之計算基準。  
@@ -257,20 +260,16 @@ To schedule an online or in-person meeting, the Client's SPOC shall provide a cl
 ### 十二、會議點數扣抵與超時計算｜Section 4.12 Meeting Point Deduction and Overtime Calculation
 
 所有經確認召開之會議（包含需求訪談、架構審查、技術討論及廠商三方會議）均計入月度顧問服務額度並依下列基準扣抵點數（具體點數換算詳見《[顧問服務與報價單](Quotation.md)》）：  
-
-* 基準時長扣點： 每場會議以六十（60）分鐘為一計算單位，扣抵五（5）點；單場會議實際時間未滿六十（60）分鐘者，仍以一（1）計算單位（即 5 點）計扣。  
-
-* 超時加扣規則： 單場會議如逾越六十（60）分鐘，每逾三十（30）分鐘（未滿三十（30）分鐘者以三十（30）分鐘計）加扣零點五（0.5）點；甲方亦得因後續行程安排，於原定結束時間準時離席。  
-
-* 臨時取消或未出席： 乙方如於會議開始前一（1）個工作日內臨時取消、改期或無故未出席，該場會議仍視同已執行並照常扣抵基準點數（5 點）。  
-
 All confirmed meetings (including requirement interviews, architecture reviews, technical discussions, and third-party vendor calls) shall be deducted from the monthly consulting capacity in accordance with the following rules (see the [Consulting Services Quotation](Quotation.md) for the detailed point conversion schedule):  
 
-* Standard Session Deduction: Each meeting session shall be calculated in units of sixty (60) minutes, deducting five (5) consulting point per unit. Any session lasting less than sixty (60) minutes shall still be deducted as one (1) complete unit (5 consulting point).  
+（一）基準時長扣點： 每場會議以六十（60）分鐘為一計算單位，扣抵五（5）點；單場會議實際時間未滿六十（60）分鐘者，仍以一（1）計算單位（即 5 點）計扣。  
+(a) Standard Session Deduction: Each meeting session shall be calculated in units of sixty (60) minutes, deducting five (5) consulting point per unit. Any session lasting less than sixty (60) minutes shall still be deducted as one (1) complete unit (5 consulting point).  
 
-* Overtime Deduction: If a meeting extends beyond sixty (60) minutes, an additional zero point five (0.5) consulting point shall be deducted for each subsequent thirty (30)-minute block (with any partial block rounded up to a full thirty (30)-minute block). The Consultant also reserves the right to conclude participation at the originally scheduled end time due to prior commitments.  
+（二）超時加扣規則： 單場會議如逾越六十（60）分鐘，每逾三十（30）分鐘（未滿三十（30）分鐘者以三十（30）分鐘計）加扣零點五（0.5）點；甲方亦得因後續行程安排，於原定結束時間準時離席。  
+(b) Overtime Deduction: If a meeting extends beyond sixty (60) minutes, an additional zero point five (0.5) consulting point shall be deducted for each subsequent thirty (30)-minute block (with any partial block rounded up to a full thirty (30)-minute block). The Consultant also reserves the right to conclude participation at the originally scheduled end time due to prior commitments.  
 
-* Late Cancellation or No-Show: If the Client cancels, reschedules, or fails to attend a confirmed meeting within one (1) business day prior to the scheduled start time, the session shall be deemed utilized and the standard unit point (5 consulting point) shall be deducted in full.  
+（三）臨時取消或未出席： 乙方如於會議開始前一（1）個工作日內臨時取消、改期或無故未出席，該場會議仍視同已執行並照常扣抵基準點數（5 點）。  
+(c) Late Cancellation or No-Show: If the Client cancels, reschedules, or fails to attend a confirmed meeting within one (1) business day prior to the scheduled start time, the session shall be deemed utilized and the standard unit point (5 consulting point) shall be deducted in full.  
 
 ### 十三、單月會議額度上限與保留｜Section 4.13 Monthly Cap on Meeting Allocation
 
@@ -290,17 +289,14 @@ To ensure sufficient capacity for in-depth system analysis, research, and archit
 
 ### 十五、客戶端配合遲延與排程順延｜Section 4.15 Client Delays and Schedule Adjustment  
 
-甲方提供顧問服務之時程，以乙方及時提供必要資料、系統資訊、存取權限及單一窗口明確決策為前提。如因乙方未及時提供資料、內部決策延宕或第三方廠商配合延誤，致工作進度停滯者：  
-
-* 交付時程自動順延： 相關交付期限按乙方遲延之日數自動順延，甲方不負任何遲延責任；如遲延超過十（10）個工作日，甲方得釋出原預留之工作檔期，並於乙方備齊資料後依當時排程重新安排。  
-
-* 月度顧問費與點數不遞延： 乙方遲延期間，本契約之月度顧問費仍應依約如期支付，且當月未實際使用之顧問點數仍依第 4.6 條規定於月底自動歸零，不得遞延至次月或要求折抵退費；跨月重啟或延續執行之工作，應計入實際執行月份之顧問點數額度。
-
+甲方提供顧問服務之時程，以乙方及時提供必要資料、系統資訊、存取權限及單一窗口明確決策為前提。如因乙方未及時提供資料、內部決策延宕或第三方廠商配合延誤，致工作進度停滯者：    
 The Consultant's delivery schedule is contingent upon the Client's timely provision of necessary data, system information, access credentials, and clear decisions from the SPOC. Where progress is delayed due to the Client's failure to provide timely information, internal decision-making delays, or delays caused by the Client's third-party vendors:  
 
-* Automatic Schedule Extension: All affected delivery timelines shall automatically extend day-for-day for the duration of the Client's delay, and the Consultant shall bear no liability for such delay. If the delay exceeds ten (10) business days, the Consultant may release the reserved work slot and reschedule the task upon receipt of all required materials based on then-current availability.
+（一）交付時程自動順延： 相關交付期限按乙方遲延之日數自動順延，甲方不負任何遲延責任；如遲延超過十（10）個工作日，甲方得釋出原預留之工作檔期，並於乙方備齊資料後依當時排程重新安排。    
+(a) Automatic Schedule Extension: All affected delivery timelines shall automatically extend day-for-day for the duration of the Client's delay, and the Consultant shall bear no liability for such delay. If the delay exceeds ten (10) business days, the Consultant may release the reserved work slot and reschedule the task upon receipt of all required materials based on then-current availability.   
 
-* No Fee Suspension or Point Rollover: During any period of Client delay, monthly consulting fees shall remain payable in full as scheduled, and any unused consulting points in that calendar month shall expire at month-end in accordance with Section 4.6 without rollover, credit, or refund. Work resumed or continued in a subsequent month shall be deducted from the consulting point allocation of the month in which the work is actually performed.
+（二）月度顧問費與點數不遞延： 乙方遲延期間，本契約之月度顧問費仍應依約如期支付，且當月未實際使用之顧問點數仍依第 4.6 條規定於月底自動歸零，不得遞延至次月或要求折抵退費；跨月重啟或延續執行之工作，應計入實際執行月份之顧問點數額度。   
+(b) No Fee Suspension or Point Rollover: During any period of Client delay, monthly consulting fees shall remain payable in full as scheduled, and any unused consulting points in that calendar month shall expire at month-end in accordance with Section 4.6 without rollover, credit, or refund. Work resumed or continued in a subsequent month shall be deducted from the consulting point allocation of the month in which the work is actually performed.  
 
 ---
 
@@ -932,15 +928,15 @@ The Consultant shall not be responsible for any consequence arising from incompl
 甲方之顧問服務係提供專業分析、研究、評估及建議，不構成對乙方最終系統、產品、商業決策、投資結果、專案成果、成本節省、效能、專案時程或其他特定商業目標之保證。  
 The Services are advisory in nature and do not constitute a guarantee, warranty, representation, or undertaking regarding:  
 
-* business performance;  
-* cost savings;  
-* return on investment;  
-* operational efficiency;  
-* project success;  
-* implementation outcomes;  
-* regulatory compliance;  
-* project schedules; or  
-* any other commercial objective or outcome.  
+(a) business performance;  
+(b) cost savings;  
+(c) return on investment;  
+(d) operational efficiency;  
+(e) project success;  
+(f) implementation outcomes;  
+(g) regulatory compliance;  
+(h) project schedules; or  
+(i) any other commercial objective or outcome.  
 
 ### 四、客戶決策責任 | Section 13.4 Client Responsibility for Decisions   
 
@@ -957,18 +953,18 @@ The Consultant shall not be liable for any decision, action, omission, implement
 除甲方故意或重大過失，或依法不得限制責任之情形外，甲方不對乙方因採用、修改、延伸、整合、部署或實際執行甲方所提供之建議、分析或交付成果所產生之間接損害、逸失利益、營業損失、商譽損失、資料損失或其他衍生性損害負責。  
 Except for liability arising from the Consultant's willful misconduct, gross negligence, or circumstances where liability cannot legally be excluded, the Consultant shall not be liable for:  
 
-* indirect damages;  
-* incidental damages;  
-* consequential damages;  
-* special damages;  
-* exemplary damages;  
-* punitive damages;  
-* loss of profits;  
-* loss of revenue;  
-* loss of business opportunity;  
-* business interruption;  
-* loss of goodwill; or  
-* loss of data,  
+(a) indirect damages;  
+(b) incidental damages;  
+(c) consequential damages;  
+(d) special damages;  
+(e) exemplary damages;  
+(f) punitive damages;  
+(g) loss of profits;  
+(h) loss of revenue;  
+(i) loss of business opportunity;  
+(j) business interruption;  
+(k) loss of goodwill; or  
+(l) loss of data,  
 
 regardless of the legal theory upon which such claim is based.  
 
@@ -983,13 +979,13 @@ Except for liability arising from the Consultant's willful misconduct, gross neg
 乙方不得以不同法律關係、不同請求權基礎、不同損害項目、不同月份、不同服務內容或不同工作項目之主張，規避前項責任上限，或使甲方累計責任超過前項責任上限。   
 The foregoing limitation of liability shall apply to all claims arising out of or related to this Agreement or the Services, regardless of the theory of liability, including:  
 
-* contract;  
-* breach of contract;  
-* negligence;  
-* tort;  
-* misrepresentation;  
-* unjust enrichment; or  
-* any other legal or equitable theory.  
+(a) contract;  
+(b) breach of contract;  
+(c) negligence;  
+(d) tort;  
+(e) misrepresentation;  
+(f) unjust enrichment; or  
+(g) any other legal or equitable theory.  
 
 The Client shall not circumvent the foregoing limitation by asserting multiple causes of action, multiple categories of damages, separate projects, separate task orders, separate service periods, or separate legal theories.  
 Under no circumstances shall the Consultant's aggregate liability exceed the limitation set forth above.  
@@ -1004,12 +1000,12 @@ With respect to any third-party intellectual property claim, the Consultant shal
 如第三方產品、服務、軟體、開源軟體或其他第三方技術之授權、權利完整性、法律合規性或持續可用性發生問題，甲方僅就其於提供服務時合理可得之資訊及已作之合理提醒負責。  
 The Consultant does not warrant or guarantee:  
 
-* the legality;  
-* availability;  
-* licensing status;  
-* intellectual property status;  
-* commercial viability; or  
-* continued support  
+(a) the legality;  
+(b) availability;  
+(c) licensing status;  
+(d) intellectual property status;  
+(e) commercial viability; or  
+(f) continued support  
 
 of any third-party product, service, open-source software, platform, framework, cloud service, or technology.  
 The Consultant's responsibility is limited to exercising reasonable professional judgment based upon information reasonably available at the time the Services are performed.  
@@ -1020,13 +1016,13 @@ The Consultant's responsibility is limited to exercising reasonable professional
 The Consultant shall be liable only for damages directly and demonstrably caused by the Consultant's own actions.  
 The Consultant shall not be liable for damages resulting from:  
 
-* the Client's decisions;  
-* implementation activities;  
-* modifications;  
-* integrations;  
-* operational practices;  
-* third-party conduct; or  
-* circumstances beyond the Consultant's control.  
+(a) the Client's decisions;  
+(b) implementation activities;  
+(c) modifications;  
+(d) integrations;  
+(e) operational practices;  
+(f) third-party conduct; or  
+(g) circumstances beyond the Consultant's control.  
 
 ### 十一、損害賠償舉證責任 | Section 13.11 Proof of Damages  
 
@@ -1082,10 +1078,10 @@ Any claim arising out of or relating to this Agreement must be commenced within 
 The Services, analyses, recommendations, and Deliverables are provided on an "AS IS" and "AS AVAILABLE" basis.  
 Except as expressly stated in this Agreement, the Consultant disclaims all warranties, whether express, implied, statutory, or otherwise, including any warranties of:  
 
-* merchantability;  
-* fitness for a particular purpose;  
-* non-infringement; or  
-* achievement of any particular result.  
+(a) merchantability;  
+(b) fitness for a particular purpose;  
+(c) non-infringement; or  
+(d) achievement of any particular result.  
 
 ---
 
@@ -1111,11 +1107,11 @@ The decision whether to acquire, license, adopt, implement, or use any third-par
 如乙方決定採用第三方產品、服務或技術方案，乙方應自行確認相關授權、契約、法規及商業條件；甲方所提供之相關分析不構成法律意見或第三方授權之保證。  
 The Client shall be solely responsible for evaluating and complying with all applicable:  
 
-* licensing terms;  
-* contractual obligations;  
-* legal requirements;  
-* regulatory requirements; and  
-* commercial conditions  
+(a) licensing terms;  
+(b) contractual obligations;  
+(c) legal requirements;  
+(d) regulatory requirements; and  
+(e) commercial conditions  
 
 associated with any third-party product, service, technology, or solution.  
 
@@ -1178,12 +1174,12 @@ If the Consultant becomes aware of a material and substantive conflict of intere
 一般性技術服務、專業知識、公開資訊、通用方法論或一般性技術能力之使用，不因本條而當然構成利益衝突。  
 The use of:  
 
-* general technical knowledge;  
-* professional experience;  
-* publicly available information;  
-* industry practices;  
-* generalized methodologies; or  
-* transferable technical skills  
+(a) general technical knowledge;  
+(b) professional experience;  
+(c) publicly available information;  
+(d) industry practices;  
+(e) generalized methodologies; or  
+(f) transferable technical skills  
 
 shall not, in and of itself, constitute a conflict of interest.  
 
@@ -1192,10 +1188,10 @@ shall not, in and of itself, constitute a conflict of interest.
 如乙方認為特定客戶、特定專案或特定資訊需要特殊限制，雙方應另行就限制範圍、期間及必要條件進行書面約定。  
 If the Client requires restrictions relating to specific customers, projects, industries, technologies, business opportunities, or categories of information, the Parties shall separately agree in writing upon:  
 
-* the scope of restriction;  
-* the duration of restriction;  
-* the affected subject matter; and  
-* any associated commercial considerations.  
+(a) the scope of restriction;  
+(b) the duration of restriction;  
+(c) the affected subject matter; and  
+(d) any associated commercial considerations.  
 
 ### 四、無競業禁止義務 | Section 16.4 No Non-Competition Obligation  
 
@@ -1253,8 +1249,8 @@ Either Party may terminate this Agreement for convenience by providing at least 
 
 ### 二、終止時之費用結算 | Section 18.2 Fees Upon Termination   
 
-契約終止時，乙方應支付甲方截至終止日已提供之服務，以及雙方已確認且甲方已保留時段之服務對價。  
-Upon termination, the Client shall pay all fees and expenses accrued through the effective date of termination, including compensation for Services performed and consulting capacity previously reserved by the Consultant pursuant to mutually approved engagements.  
+契約終止時，乙方應於終止生效日起十（10）日內，全額支付甲方截至終止日已提供之服務、雙方已確認且甲方已保留時段之服務對價、經核准之已發生或已不可撤銷承諾之差旅費用，以及所有已到期但尚未支付之款項。   
+Upon termination, the Client shall pay in full, within ten (10) days following the effective date of termination, all fees and expenses accrued through the effective date of termination, including compensation for Services performed, consulting capacity previously reserved by the Consultant pursuant to mutually approved engagements, approved reimbursable travel expenses incurred or irrevocably committed prior to termination, and all amounts previously due and unpaid.   
 
 ### 三、顧問費之性質 | Section 18.3 Nature of Retainer Fees   
 
@@ -1268,8 +1264,11 @@ Unless otherwise agreed in writing, any month in which Services have commenced s
 
 ### 五、預付款返還 | Section 18.5 Refund of Prepaid Fees   
 
-如乙方已預先支付尚未開始之服務期間費用，未開始部分得按比例返還。  
-Any prepaid consulting fees attributable to periods following the effective termination date and for which no consulting capacity has been reserved or Services commenced shall be refunded on a prorated basis.  
+（一）**不退還項目**：乙方依第二條支付之首月顧問費用，以及終止生效日前已到期或已開始提供服務月份之月度顧問費用，均屬不可退還之對價，不適用本項退費規定。    
+(a) **Non-Refundable Payments**: The first-month consulting fee paid under Article 2, and any monthly consulting fee due prior to the effective date of termination or attributable to a calendar month in which Services have commenced are strictly non-refundable and shall not be subject to refund or credit under this Section.   
+
+（二）**未開始月份之預付款返還**：除前款不退還項目外，如乙方已預先支付終止生效日之後「尚未開始」之完整服務月份顧問費用，且甲方尚未為該等月份保留專屬服務產能或啟動前置作業者，該未開始月份之預付款應於終止生效日後十五（15）日內無息返還乙方。   
+(b) **Refund of Uncommenced Future Months**: Subject to the foregoing, if the Client has prepaid monthly consulting fees for whole calendar months following the effective date of termination for which Services have not commenced and no dedicated consulting capacity has been reserved by the Consultant, such prepaid amounts for uncommenced months shall be refunded to the Client without interest within fifteen (15) days after the effective date of termination.   
 
 ### 六、進行中交付成果之處理 | Section 18.6 Treatment of Work in Progress   
 
@@ -1308,11 +1307,8 @@ Either Party may immediately terminate this Agreement upon written notice if the
 （四）為債權人利益而讓與主要資產，或與債權人達成一般性債務清理安排；   
 （d）makes an assignment for the benefit of creditors or enters into any general arrangement with creditors concerning its debts;  
 
-（五）解散、停業、歇業或停止主要營業活動；   
-（e）is dissolved, ceases business operations, or substantially discontinues its business activities;   
-
-（六）乙方有連續三十（30）日以上未依本契約支付到期款項，且於甲方書面催告後十（10）日內仍未改善者。   
-（f）fails to pay any undisputed amount due under this Agreement for more than thirty (30) days after its due date and does not cure such failure within ten (10) days after receiving written notice from the Consultant.   
+（五）乙方有連續三十（30）日以上未依本契約支付到期款項，且於甲方書面催告後十（10）日內仍未改善者。   
+（e）fails to pay any undisputed amount due under this Agreement for more than thirty (30) days after its due date and does not cure such failure within ten (10) days after receiving written notice from the Consultant.   
 
 ---
 
@@ -1323,15 +1319,15 @@ Either Party may immediately terminate this Agreement upon written notice if the
 因天災、戰爭、政府命令、重大網路或資訊基礎設施故障、疫情或其他非雙方合理控制之事由，致一方無法履行契約者，於合理範圍內不負違約責任。   
 Neither Party shall be liable for any delay or failure to perform its obligations under this Agreement to the extent caused by circumstances beyond the reasonable control of the affected Party, including:   
 
-* natural disasters;  
-* acts of war;  
-* terrorism;  
-* civil unrest;  
-* governmental actions;  
-* epidemics or pandemics;  
-* widespread failures of telecommunications or internet infrastructure;  
-* utility outages; or  
-* other circumstances beyond the reasonable control of the affected Party.  
+(a) natural disasters;  
+(b) acts of war;  
+(c) terrorism;  
+(d) civil unrest;  
+(e) governmental actions;  
+(f) epidemics or pandemics;  
+(g) widespread failures of telecommunications or internet infrastructure;  
+(h) utility outages; or  
+(i) other circumstances beyond the reasonable control of the affected Party.  
 
 ### 二、通知義務 | Section 19.2 Notice Requirement  
 
