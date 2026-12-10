@@ -248,23 +248,42 @@ The Client shall designate one (1) authorized representative with decision-makin
 
 Day-to-day collaboration shall primarily be conducted via asynchronous written communication (email or designated project documentation). Instant messaging tools shall be used solely for urgent notifications or scheduling reminders and shall not constitute formal requirements or change instructions.
 
-各專案所包含之線上會議次數與單次時長上限，依個別[工作說明書](SOW.md)約定為準。乙方應於會議前至少二十四（24）小時提供明確議程；無議程之會議甲方得予婉拒。超出[工作說明書](SOW.md)約定上限之額外會議，按[工作說明書](SOW.md)所載之超額顧問小時費率另行計費（每次最低以一（1）小時起跳）。
+各專案所包含之線上會議次數與單次時長上限，依個別[工作說明書](SOW.md)約定為準。  
+The number and maximum duration of online meetings included in each project shall be governed by the applicable [SOW](SOW.md).   
 
-The number and maximum duration of online meetings included in each project shall be governed by the applicable [SOW](SOW.md). The Client shall provide a clear agenda at least twenty-four (24) hours prior to each meeting; the Consultant may decline meetings without an agenda. Any meetings exceeding the [SOW](SOW.md) allocation shall be billed separately at the hourly consulting rate specified in the [SOW](SOW.md) (subject to a one (1) hour minimum per session).
+### 4.5 會前議程與前置準備｜Pre-Meeting Agenda Requirement
 
-### 4.5 遠端溝通 | Remote Communication
+乙方如欲召開線上或實體會議，應由單一窗口最遲於會議開始前二十四（24）小時（遇例假日則順延至前一工作日）提供明確之會議議程、討論目標及具體問題清單。如未於前述期限內提供議程，或議程內容過於籠統致無法進行有效技術評估者，甲方有權婉拒出席、要求改以書面非同步方式回覆，或將會議延後至議程完備後再行召開；且該等延後不構成甲方之服務遲延。  
+To schedule an online or in-person meeting, the Client's SPOC shall provide a clear meeting agenda, discussion objectives, and specific list of questions at least twenty-four (24) hours prior to the scheduled start time (or on the preceding business day if the notice falls on a weekend or public holiday). If no agenda is provided within such timeframe, or if the agenda is too vague to permit meaningful technical evaluation, the Consultant reserves the right to decline attendance, respond asynchronously in writing instead, or postpone the meeting until a complete agenda is submitted. Any such postponement shall not constitute a delay or default by the Consultant.
+
+### 4.6 會議點數扣抵與超時計算｜Meeting Point Deduction and Overtime Calculation
+
+所有經確認召開之會議（包含需求訪談、架構審查、技術討論及廠商三方會議）均計入顧問服務額度並依下列基準扣抵點數（具體點數換算詳見《[顧問服務與報價單](Quotation.md)》）：  
+All confirmed meetings (including requirement interviews, architecture reviews, technical discussions, and third-party vendor calls) shall be deducted from the consulting capacity in accordance with the following rules (see the [Consulting Services Quotation](Quotation.md) for the detailed point conversion schedule):  
+
+（一）基準時長扣點： 每場會議以六十（60）分鐘為一計算單位，扣抵五（5）點；單場會議實際時間未滿六十（60）分鐘者，仍以一（1）計算單位（即 5 點）計扣。  
+(a) Standard Session Deduction: Each meeting session shall be calculated in units of sixty (60) minutes, deducting five (5) consulting point per unit. Any session lasting less than sixty (60) minutes shall still be deducted as one (1) complete unit (5 consulting point).  
+
+（二）超時加扣規則： 單場會議如逾越六十（60）分鐘，每逾三十（30）分鐘（未滿三十（30）分鐘者以三十（30）分鐘計）加扣零點五（0.5）點；甲方亦得因後續行程安排，於原定結束時間準時離席。  
+(b) Overtime Deduction: If a meeting extends beyond sixty (60) minutes, an additional zero point five (0.5) consulting point shall be deducted for each subsequent thirty (30)-minute block (with any partial block rounded up to a full thirty (30)-minute block). The Consultant also reserves the right to conclude participation at the originally scheduled end time due to prior commitments.  
+
+（三）臨時取消或未出席： 乙方如於會議開始前一（1）個工作日內臨時取消、改期或無故未出席，該場會議仍視同已執行並照常扣抵基準點數（5 點）。  
+(c) Late Cancellation or No-Show: If the Client cancels, reschedules, or fails to attend a confirmed meeting within one (1) business day prior to the scheduled start time, the session shall be deemed utilized and the standard unit point (5 consulting point) shall be deducted in full.  
+
+
+### 4.7 遠端溝通 | Remote Communication
 
 雙方得透過電子郵件、視訊會議、電子文件及其他雙方同意之遠端協作工具進行溝通及專案管理。
 
 The Parties may communicate and coordinate project activities through email, video conferencing, electronic documents, and other mutually agreed remote collaboration tools.
 
-### 4.6 無固定工時義務 | No Fixed Working Hours
+### 4.8 無固定工時義務 | No Fixed Working Hours
 
 除[工作說明書](SOW.md)另有約定外，甲方無提供固定每日工作時數、出勤、常駐或待命服務之義務。
 
 Unless otherwise specified in the applicable [SOW](SOW.md), the Consultant shall not be subject to fixed daily working hours, attendance requirements, residency obligations, or standby requirements.
 
-### 4.7 內部工作文件 | Internal Working Materials
+### 4.9 內部工作文件 | Internal Working Materials
 
 除雙方另有書面約定外，甲方無須提供未列為正式交付成果之研究筆記、草稿、內部分析過程、工作底稿或其他內部文件。
 

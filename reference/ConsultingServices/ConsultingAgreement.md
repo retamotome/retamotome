@@ -245,7 +245,7 @@ The Consultant may maintain reasonable records of services performed, including 
 Unless otherwise agreed in writing, the Consultant shall have no obligation to disclose personal notes, preliminary drafts, internal analyses, working papers, research methodologies, or other internal materials that are not expressly identified as deliverables.  
 
 ### 九、指定單一窗口 | Section 4.9 Designated Single Point of Contact
-乙方應指定一名具充分決策與確認權限之代表人作為「單一決策窗口」（以下稱「單一窗口」），負責需求提出、優先級排序、工作項目確認及相關事項之書面或正式對齊。乙方如欲更換單一窗口，應事先以書面通知甲方；於書面通知送達前，甲方得合理信賴原指定窗口之指示。  
+乙方應指定一（1）名具充分決策與確認權限之代表人作為「單一決策窗口」（以下稱「單一窗口」），負責需求提出、優先級排序、工作項目確認及相關事項之書面或正式對齊。乙方如欲更換單一窗口，應事先以書面通知甲方；於書面通知送達前，甲方得合理信賴原指定窗口之指示。  
 The Client shall designate one (1) representative with sufficient decision-making and approval authority as the "Single Point of Contact" (the "SPOC") responsible for submitting requests, prioritizing tasks, confirming scope or work items, and formally aligning on matters under this Agreement. Any change to the SPOC shall be notified to the Consultant in writing in advance; prior to receipt of such written notice, the Consultant may reasonably rely on instructions from the previously designated SPOC.  
 
 ### 十、多頭指令與非授權窗口排除 | Section 4.10 Exclusion of Multiple or Unauthorized Contacts

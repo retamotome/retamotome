@@ -104,26 +104,26 @@ All Services shall be performed remotely. Business travel, on-site attendance, a
 （1）程式碼撰寫、系統建置、部署與維運；  
 （2）資料清洗或歷史資料遷移執行；  
 （3）終端使用者操作手冊撰寫；  
-（4）跨部門日常行政協調；  
-（5）超出本工作說明書第 A.11 條上限之額外會議或現場駐點支援。  
+（4）內部人員管理；  
+（5）跨部門行政協調；  
+（6）廠商商務議價；以及  
+（7）超出本工作說明書第 A.11 條上限之額外會議或現場駐點支援。  
 
 This Project covers technology strategy, system analysis, and architectural specifications only, and strictly excludes:   
 
 (1) coding, system implementation, deployment, and operations;   
 (2) data cleansing or historical data migration execution;  
 (3) end-user operation manuals;   
-(4) routine cross-departmental administrative coordination; and   
-(5) meetings exceeding the limits in Section A.11 or on-site attendance.  
+(4) internal staff management;  
+(5) cross-departmental coordination;   
+(6) commercial price negotiations with vendors; and   
+(7) meetings exceeding the limits in Section A.11 or on-site attendance.  
 
 ## A.11 特別約定 | Special Terms
 
 **會議次數與時長上限：** Phase 1 包含至多 `[2]` 場線上訪談會議，Phase 2 包含至多 `[2]` 場線上設計審查會議，每場會議上限 `[90]` 分鐘。    
-**修訂次數上限：** 每階段交付文件包含至多 `[2]` 次原範圍內之細節修訂。    
-**超額顧問費率：** 超出上述上限之額外會議、臨時技術諮詢或[需求變更](ChangeRequest.md)（CR），按每小時新臺幣 `[Hourly Rate]` 元整計費（每次最低以 1 小時起跳）。    
 
 **Meeting Limits:** Phase 1 includes up to `[2]` online discovery sessions, and Phase 2 includes up to `[2]` online design review sessions, with each session capped at `[90]` minutes.    
-**Revision Limits:** Deliverables in each phase include up to `[2]` rounds of minor revisions within the original scope.    
-**Additional Consulting Rate:** Any additional meetings beyond the above allocation, ad-hoc technical advisory, or [Change Requests](ChangeRequest.md) (CR) shall be billed at NT$`[Hourly Rate]` per hour (subject to a 1-hour minimum per session).   
 
 ## A.12 雙方確認 | Acceptance and Execution
 

@@ -68,6 +68,12 @@ The consulting engagement is conducted on an independent and impartial basis, fo
 
 ## 顧問服務費率 | Consulting Service Rates  
 
+* **點數基準價值：** **1 點 ＝ NT\$ 1,000**。  
+*Point Baseline Value: **1 Point = NT\$ 1,000**.*  
+
+* **最低扣點單位：** 所有模組每次啟動諮詢、會議或文件審閱作業，最低計費／扣點單位為 **0.5 小時**（即 Level 1 最低 **2.5 點**、Level 2 最低 **3.5 點**、Level 3 最低 **4.5 點**）。超額使用時可加購點數包或按各等級小時費率結算。  
+*Minimum Billing Unit: Minimum deduction/billing unit is **0.5 hours** per engagement session or document review across all modules (i.e., min. **2.5 pts** for Level 1, **3.5 pts** for Level 2, **4.5 pts** for Level 3). Overages can be covered via top-up packs or billed per hourly tier rates.*  
+
 | **服務等級<br>Service Level**         | **服務項目<br>Scope**         | **交付成果<br>Deliverables** | **費率<br>Rate**  |  **點數<br>Point**  |  
 | ------------------- |  ---------------- | ------------------- | ------------------- |  ------------------- |
 | Level 1｜顧問諮詢<br>Advisory Service | • 會議及即時技術諮詢<br>• 技術諮詢與問題討論<br>• 導入方向建議<br>• 系統需求訪談<br>• 技術評估會議<br>• 技術問答與經驗分享<br>• Technical consultation<br>• Requirements discovery<br>• Solution discussions <br>• Assessment meetings | • 技術建議摘要<br>• 後續改善建議<br>• Technical recommendations<br>• Improvement actions | NT\$ 5,000／小時<br>NT\$ 5,000／hr | 5 點／小時<br>5 Points／hr      |
@@ -77,16 +83,55 @@ The consulting engagement is conducted on an independent and impartial basis, fo
 
 ---
 
-## 專案型服務 | Project-Based Services  
+## 啟動合作流程 | Onboarding Process
+
+1. **需求對焦（30 分鐘線上免費初談）｜ Alignment Call (Complimentary 30-Min Online Session):**  
+   確認商業目標、痛點與適用模組。   
+   *Align on business objectives, pain points, and applicable modules.*  
+
+2. **報價與工作範圍確認 ｜ Proposal & Scope Sign-Off:**  
+   簽署模組化報價單，明定交付物清單、基準點數額度與時程。   
+   *Execute the modular quote specifying deliverables, baseline point quotas, and timelines.*  
+
+3. **支付啟動款並展開作業 ｜ Kickoff & Execution:**  
+   收到首期款項後即刻啟動資料盤點與架構分析，並按實際執行進度依費率核銷點數。   
+   *Data review and architectural analysis begin immediately upon receipt of the upfront payment, with points settled per actual execution rates.*  
+
+---
+
+## 專案型服務 | Project-Based Services   
+
+**定位：精實決策（LEAN Governance）｜頂層架構設計｜風險前置排除**\
+**Positioning: LEAN Governance | Top-Level Architecture | Pre-emptive Risk Mitigation**
+
+---
+
+**【核心服務理念 | Core Philosophy】** 
+
+企業在啟動新事業、部門分拆或導入關鍵技術（如 AI、自動化與數位孿生）的初期，最大的成本往往不是開發費用，而是 **「方向錯誤的沉沒成本」** 與 **「過早擴編高階全職人員的固定負擔」** 。   
+When launching a new venture, spinning off a business unit, or adopting critical technologies (such as AI, automation, and digital twins), the highest cost is rarely development itself—it is the **sunk cost of strategic misdirection** and the **fixed overhead of prematurely hiring senior full-time staff**.  
+
+本專案型顧問服務採用 **「模組化、高密度、按需啟動」** 的合作模式，專注於前期的系統診斷、架構藍圖與外包驗收標準制定，協助決策者以全職架構師 **12%～15%** 的年度預算，取得同等級的頂層技術把關，並將執行與維運完全交還內部團隊或外部廠商照表操課。   
+This Project-Based Advisory Retainer Plan operates on a **"Modular, High-Density, On-Demand"** model. Focusing exclusively on upfront system diagnostics, architectural blueprints, and vendor acceptance criteria, it enables decision-makers to secure executive-level technical governance at **12%–15%** of the annual cost of a full-time architect, leaving execution and operations entirely to internal teams or external vendors.  
+
+**【模組化服務與標準定價結構 | Modular Services & Standard Pricing Structure】** 
+
+| 服務模組<br>Service Module | 適用情境<br>Target Scenarios | 核心交付物與扣點規則<br>Core Deliverables & Deduction Rules | 預估週期<br>Timeline | 標準報價 (TWD)<br>Standard Fee | 付款條件<br>Payment Terms |
+| :--- | :--- | :--- | :---: | :---: | :--- |
+| **前置模組（Module 0）**<br>**彈性顧問點數包**<br>*Flexible Advisory Point Pack* | **初期需求探索與快速把關：**<br>專案方向尚未完全定案，需要高頻對頻收斂 MVP 邊界、快篩廠商報價單或進行階段性技術諮詢。<br><br>*Early-Stage Discovery: Aligning MVP scope, vetting vendor quotes, and ad-hoc advisory before committing to a full project.* | • **30 點** 彈性顧問額度（依「[顧問服務費率](#顧問服務費率--consulting-service-rates)」實際使用扣點）<br>  *(30 flexible consulting points, deducted based on actual usage per [Consulting Service Rates](#顧問服務費率--consulting-service-rates))*<br>• **效期限制：** 自啟用日起算 **45 個日曆天**；逾期未用完畢自動作廢，不退費亦不展延<br>  *(Valid for **45 calendar days**; unused points expire automatically without refund or rollover)* | 45 個日曆天<br>*45 Calendar Days* | **NT\$ 30,000**<br>/ 包 *(per pack)* | • 簽約時 **100% 預付**<br>  *(100% prepaid upon signing)* |
+| **模組 A**<br>**系統診斷與風險評估**<br>*Module A: Diagnostic & Risk Audit* | **新事業啟動／技術導入前：**<br>評估導入 AI、自動化或新系統之可行性，在投入大筆預算前排除技術與架構盲點。<br><br>*Pre-Launch / Tech Adoption: Evaluating feasibility and eliminating blind spots before committing major capital.* | • 現有架構／流程痛點診斷書 *(System & Process Pain-Point Audit)*<br>• 技術選型與導入風險評估矩陣 *(Tech Stack & Risk Assessment Matrix)*<br>• 精實人力與資源配置建議 *(LEAN Resource Allocation Plan)*<br>• **1 場** 決策簡報與核心團隊交接（上限 2hr） *(1 Executive Briefing, max 2 hrs)*<br>• **計費核銷：** 依「[顧問服務費率](#顧問服務費率--consulting-service-rates)」實際使用扣點<br>  *(Billing & Deduction: Deducted based on actual usage per [Consulting Service Rates](#顧問服務費率--consulting-service-rates))* | 2～3 週<br>*2–3 Weeks* | **NT\$ 140,000**<br>/ 案 *(per project)* | • 簽約預付 **50%** 訂金<br>  *(50% upfront upon signing)*<br>• 交付簡報後 7 日內付清 **50%**<br>  *(50% within 7 days of briefing)* |
+| **模組 B**<br>**架構藍圖與驗收標準**<br>*Module B: Architecture & Governance* | **確定開發或採購系統時：**<br>內部缺乏頂層架構師，需要建立系統藍圖、外包招標規格及驗收防線以把關廠商交付品質。<br><br>*System Build / Procurement: Defining system blueprints, RFP specs, and UAT standards to govern external vendors.* | • 系統整體架構圖 *(System Architecture Blueprint)*<br>• 核心資料流與介面規格（API / Spec） *(Core Data Flow & Interface Specs)*<br>• 外部廠商招標規格書（RFP） *(Vendor Request for Proposal Specs)*<br>• 系統驗收標準（UAT）與里程碑表 *(UAT Criteria & Milestone Roadmap)*<br>• **計費核銷：** 依「[顧問服務費率](#顧問服務費率--consulting-service-rates)」實際使用扣點<br>  *(Billing & Deduction: Deducted based on actual usage per [Consulting Service Rates](#顧問服務費率--consulting-service-rates))* | 4～8 週<br>*4–8 Weeks* | **NT\$ 350,000**<br>/ 案 *(per project)* | • 簽約啟動款 **40%**<br>  *(40% upfront kickoff)*<br>• 架構確認 **30%**<br>  *(30% upon blueprint approval)*<br>• 規格交付 **30%**<br>  *(30% upon final delivery)* |
+| **模組 C**<br>**高階戰略陪跑與諮詢**<br>*Module C: Retainer Advisory* | **分拆或新創營運初期：**<br>決策者需要一位不進駐辦公室、能隨時對頻看盲點、快篩技術方案與報價的幕後智囊。<br><br>*Early-Stage Operations: On-call strategic sounding board for leadership to vet proposals and spot blind spots without full-time overhead.* | • 每月上限 **4 小時** 深度一對一決策諮詢 *(Up to 4 hrs/month 1-on-1 advisory)*<br>• 關鍵技術文件／廠商報價單快篩建議 *(Rapid review of tech docs & quotes)*<br>• 非同步文字／語音決策反饋（48hr 內回覆） *(Async feedback within 48 hrs)*<br>• **計費核銷：** 依「[顧問服務費率](#顧問服務費率--consulting-service-rates)」實際使用扣點（每月基準額度 **48 點**，當月未用完點數不跨月遞延）<br>  *(Billing & Deduction: Deducted based on actual usage per [Consulting Service Rates](#顧問服務費率--consulting-service-rates); **48 points/month** baseline quota, unused points do not roll over)* | 以「季」為單位<br>*(3 個月)*<br><br>*Quarterly<br>(3 Months)* | **NT\$ 48,000**<br>/ 月 *(per month)*<br>*(季約 NT\$ 144,000 / Qtr)* | • 每月 **1 日預付** 當月顧問費<br>  *(Prepaid on the 1st of each month)* |
+
+**【投資報酬率（ROI）參照基準 / ROI Benchmark】**   
+
+* **聘請全職資深系統架構師／技術總監：** 年薪約 NT\$ 180～240 萬（含勞健保、獎金與招募沉沒成本，且新事業初期常面臨工作量不飽滿之閒置）。   
+*Hiring a Full-Time Senior Architect / Tech Director: \~NT\$ 1.8M–2.4M/year (including benefits, bonuses, and recruiting sunk costs, often with underutilized capacity in early stages).*   
+* **採用本外部顧問方案（以模組 A ＋ 一季模組 C 為例）：** 總投入僅 **NT\$ 284,000**，即可在最關鍵的決策期完成風險排除與架構定錨，且零固定人事包袱。   
+*Engaging This Advisory Model (e.g., Module A + 1 Quarter of Module C): Total investment of **NT\$ 284,000** secures critical risk mitigation and architectural anchoring with zero fixed headcount burden.*   
 
 本專案型顧問服務方案所涵蓋之服務內容、服務範圍、交付方式、雙方權利義務及相關執行規範，均以《[RETA 專案型獨立技術策略與系統架構顧問服務合約](ProjectBasedConsultingAgreement.md)》之約定為準。    
  The scope of services, deliverables, engagement methods, rights and obligations of both parties, and all related consulting activities under the Project-Based Advisory Retainer Plan shall be governed by the provisions set forth in the [RETA PROJECT-BASED INDEPENDENT TECHNOLOGY STRATEGY AND SYSTEM ARCHITECTURE CONSULTING SERVICES AGREEMENT](ProjectBasedConsultingAgreement.md).   
-
-| **項目<br>Service**                   | **內容<br>Scope**             | **參考費用<br>Fee**         |
-| -------------------------- | -------------------- | -------------------- |
-| 技術工作坊<br>Technical Workshop                   | 3 小時技術交流與規劃<br>3-hour workshop     | NT\$30,000 ~ NT\$50,000       |
-| 彈性顧問點數包<br>Flexible Advisory Point Pack | 30 點彈性顧問額度（有效期限 45 個日曆天，逾期未使用完畢之點數自動作廢，不退費亦不展延）<br>適用於初期需求探索、MVP 邊界收斂、廠商報價審閱及階段性技術諮詢（依 Level 1–3 費率實際扣點）<br>30 flexible consulting points (valid for 45 calendar days; unused points expire automatically without refund or rollover)<br>Ideal for early-stage discovery, MVP scope alignment, vendor quote reviews, and ad-hoc technical advisory (deducted per Level 1–3 rates) | NT\$30,000 ~ NT\$36,000 |
-| Level 1-3 顧問服務<br>Level 1-3 Consulting Service | 詳見 [顧問服務](#顧問服務費率--consulting-service-rates)<br>Refer to [Consulting Service](#顧問服務費率--consulting-service-rates) | 依實際工時報價<br>Depends on effort. |
 
 ### 案例分享 | Case Study  
 
@@ -96,10 +141,10 @@ Preview Version 預覽版。 ☑️ Chinese Only.
 
 | 項目                                  | 服務內容                                                                                | 工時      | 費用             |
 | ----------------------------------- | ----------------------------------------------------------------------------------- | --------- | -------------- |
-| [技術導入風險分析](./PhysicalAI/StrategyRiskAssessment.md)           | NVIDIA Physical AI 技術風險、技術成熟度、Sim-to-Real、硬體成本及導入風險評估。<br>:bulb: 核心問題：有哪些技術風險？ | 24 小時     | NT$184,000     |
-| [NVIDIA 平台整合方式及企業自主開發分析](./PhysicalAI/Solution-with-NVIDIA.md) | NVIDIA 技術整合架構、Workflow Engine、AI Robotics、Simulation Framework、CAD Pipeline 及技術選型評估。<br>:bulb: 核心問題：如何利用 NVIDIA 建構？ | 26 小時     | NT$208,000     |
-| [非 NVIDIA 依賴型 Physical AI 替代架構設計與技術自主性評估](./PhysicalAI/Solution-without-NVIDIA.md) | 評估非 NVIDIA 技術組合、自主 Simulation Core、技術替代方案及平台自主性。<br>:bulb: 核心問題：如何降低平台依賴？<br>:bookmark: [ChatGPT 的專業評價](./PhysicalAI/Solution-without-NVIDIA.md#chatgpt-的專業評價)  | 45 小時     | NT$359,000     |
-| [企業自主工業認知平台](./PhysicalAI/IndustrialCognitivePlatform.md) | **NVIDIA-independent Core with Pluggable Simulation Ecosystem**，也就是核心自主、模擬生態可替換的混合架構。<br>:bulb: 核心問題：如何形成企業自主的核心能力？<br>:bookmark: [ChatGPT 的專業評價](./PhysicalAI/IndustrialCognitivePlatform.md#chatgpt-的專業評價) | 56 小時 | NT$456,000 |
+| [技術導入風險分析](./PhysicalAI/StrategyRiskAssessment.md)           | NVIDIA Physical AI 技術風險、技術成熟度、Sim-to-Real、硬體成本及導入風險評估。<br>:bulb: 核心問題：有哪些技術風險？ | 24 小時     | NT$184,000<br>[諮詢服務報價](./PhysicalAI/StrategyRiskAssessment.md#諮詢服務報價)     |
+| [NVIDIA 平台整合方式及企業自主開發分析](./PhysicalAI/Solution-with-NVIDIA.md) | NVIDIA 技術整合架構、Workflow Engine、AI Robotics、Simulation Framework、CAD Pipeline 及技術選型評估。<br>:bulb: 核心問題：如何利用 NVIDIA 建構？ | 26 小時     | NT$208,000<br>[諮詢服務報價](./PhysicalAI/Solution-with-NVIDIA.md#諮詢服務報價)     |
+| [非 NVIDIA 依賴型 Physical AI 替代架構設計與技術自主性評估](./PhysicalAI/Solution-without-NVIDIA.md) | 評估非 NVIDIA 技術組合、自主 Simulation Core、技術替代方案及平台自主性。<br>:bulb: 核心問題：如何降低平台依賴？<br>:bookmark: [ChatGPT 的專業評價](./PhysicalAI/Solution-without-NVIDIA.md#chatgpt-的專業評價)  | 45 小時     | NT$359,000<br>[諮詢服務報價](./PhysicalAI/Solution-without-NVIDIA.md#諮詢服務報價)     |
+| [企業自主工業認知平台](./PhysicalAI/IndustrialCognitivePlatform.md) | **NVIDIA-independent Core with Pluggable Simulation Ecosystem**，也就是核心自主、模擬生態可替換的混合架構。<br>:bulb: 核心問題：如何形成企業自主的核心能力？<br>:bookmark: [ChatGPT 的專業評價](./PhysicalAI/IndustrialCognitivePlatform.md#chatgpt-的專業評價) | 56 小時 | NT$456,000<br>[諮詢服務報價](./PhysicalAI/IndustrialCognitivePlatform.md#諮詢服務報價) |
 | **合計**  | | **151 小時** | **NT$1,207,000** |
 
 
@@ -137,11 +182,6 @@ This allocation is provided as an example only. Actual consulting points may var
 
 - 2–4 次技術顧問會議  
  2–4 Technical Advisory Sessions  
-
-> [!note]  
-> **技術顧問會議規則 | Technical Advisory Session Rules**  
-> 每月包含之技術顧問會議上限為 2～4 次（每次上限 60 分鐘），依 Level 1 顧問諮詢（5 點／小時） 扣除當月顧問點數。會議須於會前 24 小時提供明確議程與待討論事項；若會議超時、臨時加開或超出當月點數額度，將按實際投入時間折算點數扣除，或依費率另行計費。  
-> Monthly technical advisory sessions are capped at 2–4 sessions per month (up to 60 minutes per session) and deducted from the monthly consulting points balance at the Level 1 Advisory rate (5 points/hour). A clear agenda and discussion list must be provided at least 24 hours in advance. Any session overtime, ad-hoc session, or usage exceeding the monthly point allocation will be deducted proportionally based on actual time spent or billed separately at the applicable rate.  
 
 - 系統架構評估報告  
  Systems Architecture Assessment Report  
