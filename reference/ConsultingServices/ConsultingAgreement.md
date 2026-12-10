@@ -1249,8 +1249,8 @@ Either Party may terminate this Agreement for convenience by providing at least 
 
 ### 二、終止時之費用結算 | Section 18.2 Fees Upon Termination   
 
-契約終止時，乙方應於終止生效日起十（10）日內，全額支付甲方截至終止日已提供之服務、雙方已確認且甲方已保留時段之服務對價、經核准之已發生或已不可撤銷承諾之差旅費用，以及所有已到期但尚未支付之款項。   
-Upon termination, the Client shall pay in full, within ten (10) days following the effective date of termination, all fees and expenses accrued through the effective date of termination, including compensation for Services performed, consulting capacity previously reserved by the Consultant pursuant to mutually approved engagements, approved reimbursable travel expenses incurred or irrevocably committed prior to termination, and all amounts previously due and unpaid.   
+契約終止時，乙方應於終止生效日起十（10）日內，全額支付甲方截至終止日已提供之服務、雙方已確認且甲方已保留時段之服務對價、經單一窗口確認之超額點數（1.2 倍）與加急處理費用（1.5 倍）、經核准之已發生或已不可撤銷承諾之差旅費用，以及所有已到期但尚未支付之款項。
+Upon termination, the Client shall pay in full, within ten (10) days following the effective date of termination, all fees and expenses accrued through the effective date of termination, including compensation for Services performed, consulting capacity previously reserved by the Consultant pursuant to mutually approved engagements, SPOC-confirmed excess points (1.2x) and expedited service fees (1.5x), approved reimbursable travel expenses incurred or irrevocably committed prior to termination, and all amounts previously due and unpaid.
 
 ### 三、顧問費之性質 | Section 18.3 Nature of Retainer Fees   
 
