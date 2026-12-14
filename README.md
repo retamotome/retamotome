@@ -35,7 +35,7 @@
 
 | Course 課程 | Description 說明 | 
 |:-----|:-------|
-| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md)<br>●　伯樂 × 千里馬 攻防三部曲<br> ☑️ Chinese Only |  
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md)<br>●　伯樂 × 千里馬 攻防三部曲｜兵法 × 星盤 雙軌策略解析<br> ☑️ Chinese Only |  
 
 ---
 
