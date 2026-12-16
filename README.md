@@ -35,7 +35,7 @@
 
 | Series 系列 | Description 說明 | 
 |:-----|:-------|
-| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md)<br>●　伯樂 × 千里馬 攻防三部曲｜傳產、外商、獨立軍師｜兵法 × 星盤 雙軌策略解析<br> ☑️ Chinese Only |  
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [職場江湖：破局攻略](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md)<br>在職場這座複雜的系統裡，真正的風險往往不在於努力不夠，而在於看不見權力結構、利益交換與系統盲點。本系列以「冷靜拆解、不站隊、重邊界」為核心，透過三層遞進的內容矩陣，陪你看穿遊戲規則並建立獨立的生存座標。<br>In the complex system of the modern workplace, the greatest risks rarely stem from a lack of effort—they come from missing hidden power structures, unspoken incentives, and architectural blind spots. Built on calm objectivity, firm boundaries, and zero political bias, this series maps out a three-tier strategic matrix to help clear-headed professionals and leaders navigate high-stakes dynamics.<br>☑️ Chinese Only |  
 
 ---
 
