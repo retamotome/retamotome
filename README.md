@@ -43,15 +43,22 @@
 
 | Service 服務 | Description 說明 | 
 |:-----|:-------|
-| <a href="./reference/ConsultingServices/Quotation.md" target="_blank"><image src="./reference/img/ConsultingTeamBanner.png" width="200"></a> | [Consulting Services Quotation｜顧問服務與報價單](./reference/ConsultingServices/Quotation.md) <br>本顧問服務旨在協助企業進行系統架構、技術方案及技術策略之分析與評估，提供客觀且專業之技術建議，以降低技術導入風險、提升系統整合效益，並支援企業之技術決策與長期發展規劃。<br>The consulting services are intended to support organizations in evaluating system architectures, technical solutions, and technology strategies. Independent and professional recommendations will be provided to reduce implementation risks, improve system integration effectiveness, and support both technical decision-making and long-term technology planning. |  
+| <a href="./reference/ConsultingServices/Quotation.md" target="_blank"><image src="./reference/img/ConsultingTeamBanner.png" width="200"></a> | [Consulting Services Quotation｜顧問服務與報價單](./reference/ConsultingServices/Quotation.md) <br>The consulting services are intended to support organizations in evaluating system architectures, technical solutions, and technology strategies. Independent and professional recommendations will be provided to reduce implementation risks, improve system integration effectiveness, and support both technical decision-making and long-term technology planning.<br>本顧問服務旨在協助企業進行系統架構、技術方案及技術策略之分析與評估，提供客觀且專業之技術建議，以降低技術導入風險、提升系統整合效益，並支援企業之技術決策與長期發展規劃。 |  
 
 ---
 
 ## License｜授權條款
 
+Copyright © 2026 Reta Pan (潘貞元)  
 © 2026 作者 潘貞元（Reta Pan）。   
 
+Educational content and course materials may be shared under
+`Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International`.  
 課程教材與公開教學內容採用 `Creative Commons 姓名標示－非商業性－相同方式分享 4.0 國際版` 授權。  
+
+Character IP, worldbuilding, and original character settings are **excluded** from the Creative Commons license.  
+角色 IP、世界觀及角色設定 **不** 包含於Creative Commons 授權範圍內。  
+
+For the complete license terms, rights and obligations, restrictions on use, and other applicable conditions, please refer to the [Full License Terms]((https://github.com/retamotome/retamotome/blob/main/LICENSE.md)). By using this work, you acknowledge that you have read, understood, and agree to comply with such terms.  
 詳細授權內容、權利義務、使用限制及其他相關條件，請參閱《[完整授權條款](https://github.com/retamotome/retamotome/blob/main/LICENSE.md)》。您使用本站任何作品，即表示已充分閱讀、確已知悉並同意遵守該等條款與規定，並承認其具有法律約束力。  
 
-角色設定、世界觀設定、人物形象與相關 IP **不** 包含於 Creative Commons 授權範圍內，除另有說明外，[保留一切權利（All Rights Reserved）](./LICENSE.md)。
