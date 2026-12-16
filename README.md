@@ -59,6 +59,6 @@ Educational content and course materials may be shared under
 Character IP, worldbuilding, and original character settings are **excluded** from the Creative Commons license.  
 角色 IP、世界觀及角色設定 **不** 包含於Creative Commons 授權範圍內。  
 
-For the complete license terms, rights and obligations, restrictions on use, and other applicable conditions, please refer to the [Full License Terms]((https://github.com/retamotome/retamotome/blob/main/LICENSE.md)). By using this work, you acknowledge that you have read, understood, and agree to comply with such terms.  
+For the complete license terms, rights and obligations, restrictions on use, and other applicable conditions, please refer to the [Full License Terms](https://github.com/retamotome/retamotome/blob/main/LICENSE.md). By using this work, you acknowledge that you have read, understood, and agree to comply with such terms.  
 詳細授權內容、權利義務、使用限制及其他相關條件，請參閱《[完整授權條款](https://github.com/retamotome/retamotome/blob/main/LICENSE.md)》。您使用本站任何作品，即表示已充分閱讀、確已知悉並同意遵守該等條款與規定，並承認其具有法律約束力。  
 
